@@ -13,17 +13,19 @@ layout: post
 
 なおこのパスは、Pythonの基本的なコーディング経験があることを前提としています。必要に応じて、[Python for Beginners](https://www.python.org/about/gettingstarted/)をご覧ください。
 
----
-[1. <img src="./assets/icons/1.png" width="40%"/>](#1-)
-
-[2. <img src="./assets/icons/Python2.png" width="40%"/>](#2-)
-
-[3. <img src="./assets/icons/Python3.png" width="40%"/>](#3-)
-
-[4. <img src="./assets/icons/Python4.png" width="40%"/>](#4-)
+日本語のオンラインラーニング：<a href="https://learning.intersystems.com/course/view.php?name=PythonLP-JA" target="_blank">🧭 InterSystems で Python アプリケーションを作成する</a>
 
 ---
-## 1. <img src="./assets/icons/1.png" width="70%"/>
+[1. はじめに](#sec-1)
+
+[2. クライアントの Python アプリから接続](#sec-2)
+
+[3. PythonをObjectScriptと並行して実行する](#sec-3)
+
+[4. Python と IRISでアプリを構築](#sec-4)
+
+---
+## 1. はじめに {#sec-1}
 
 InterSystems のアプリケーションで Python ライブラリを活用する方法をご説明します。
 
@@ -56,7 +58,7 @@ Python 開発者が、InterSystems 製品を使用してアプリケーション
         例えば、CPU やメモリの使用率が高い場合やコードの安定性に疑問がある場合に使用します。
 
 ---
-## 2. <img src="./assets/icons/Python2.png" width="70%"/>
+## 2. クライアントの Python アプリから接続 {#sec-2}
 
 Python アプリケーションを　InterSystems 製品に接続するための最も一般的なオプションである pyodbc の使用方法について説明します。
 
@@ -68,13 +70,13 @@ Python アプリケーションを　InterSystems 製品に接続するための
 {% include youtube-list.html id="6ZMb3asLdKY" list="PLzSN_5VbNaxBPaSSINLzv-CkDJy00bOSQ&index=6" %}
 
 ---
-## 3. <img src="./assets/icons/Python3.png" width="70%"/>
+## 3. PythonをObjectScriptと並行して実行する {#sec-3}
 
 Embedded Python を使用して ObjectScript と並行して Python ライブラリを呼び出すことができます。
 
 {% include youtube.html id="qhNnS7rN7XE" %}
 <br>
-上記ビデオの日本語字幕入りビデオはこちら👉<a href="https://learning.intersystems.com/course/view.php?name=EmbeddedPythonOverview" target="_blank">What Is Embedded Python?</a>
+上記ビデオの日本語字幕入りビデオはこちら👉<a href="https://learning.intersystems.com/course/view.php?name=EmbeddedPythonOverview-JA" target="_blank">🎬 Embedded Python とは？</a>
 
 <details class="transcript2">
 <summary> ▶日本語字幕 </summary>
@@ -126,10 +128,10 @@ Embedded Python を使用する場合 3 つの異なる方法でコードを書�
 </details>
 <br>
 
-- <a href="https://learning.intersystems.com/course/view.php?name=EmbeddedPythonQS" target="_blank">ビデオ（英語／日本語字幕あり）：演習環境付き演習：Embedded Python QuickStart</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=EmbeddedPythonQS-JA" target="_blank">🛠️ Embedded Python クイックスタート</a>
 
 > **英語ですが、オンラインコースもあります**
->- <a href="https://learning.intersystems.com/course/view.php?name=EmbeddedPythonParsingImages" target="_blank">Parsing Images and Charting Data with Embedded Python</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=EmbeddedPythonParsingImages-JA" target="_blank">🛠️ Embedded Python でイメージを解析し、データをグラフ化する</a>
 {: .block-tip}
 
 ↑上記オンラインコース演習と同等の内容をお試しいただける記事👉<a href="https://jp.community.intersystems.com/node/513136" target="_blank">Embedded Python を使ってレシート（JPG）の中身を IRIS に登録してみました</a>
@@ -159,17 +161,17 @@ Embedded Python を使用する場合 3 つの異なる方法でコードを書�
 <br>
 > **英語オプションビデオもあります**
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=PythonLibrariesOS" target="_blank">Using Python Libraries from ObjectScript with Embedded Python</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=PythonLibrariesOS-JA" target="_blank">🎬 Embedded Python で ObjectScript から Python ライブラリを使用する</a>
 >
 >    このビデオでは、IRIS ターミナルを利用して ObjectScript から Python を実行する方法を解説しています。
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Embedded%20Python%20with%20Interoperability" target="_blank">Leveraging Embedded Python in Interoperability Productions</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Embedded%20Python%20with%20Interoperability-JA" target="_blank">🎬 Interoperability（相互運用）プロダクションで Embedded Python を活用する</a>
 >
 >    InterSystems サーバーの Interoperability プロダクションで Embedded Python を活用する方法を解説しています。
 >    
 >    ビジネスホストのコンテキストとライフサイクルにおける Embedded Python の利点について学習できます。また、AWS SNS と OPC UA サーバとの統合デモをご覧いただき、Embedded Python を使ったビジネスホストの構築方法をご紹介します。
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Embedded%20Python%20for%20ObjectScript%20Developers:%20Working%20with%20Python%20and%20ObjectScript%20Side-By-Side" target="_blank">Using the InterSystems IRIS Library from Embedded Python</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Embedded%20Python%20for%20ObjectScript%20Developers:%20Working%20with%20Python%20and%20ObjectScript%20Side-By-Side-JA" target="_blank">🎬 Embedded Python から InterSystems IRIS ライブラリを使用する</a>
 >
 >    Python を使用して InterSystems IRIS® data platform と対話する方法をご紹介します。
 >    
@@ -182,7 +184,7 @@ Embedded Python を使用する場合 3 つの異なる方法でコードを書�
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=GEPYTHON" target="_blank">ドキュメント：組み込みPythonの使用法</a>
 
 ---
-## 4. <img src="./assets/icons/Python4.png" width="70%"/>
+## 4. Python と IRISでアプリを構築 {#sec-4}
 
 InterSystems Python SDK を使用して、Python から InterSystems IRIS クラスのインスタンスをリモートで作成および操作できます。また、外部言語サーバを使用して、InterSystems 製品から外部プロセスで実行されている Python コードを呼び出す方法をご紹介しています。
 
@@ -194,13 +196,13 @@ InterSystems Python SDK を使用して、Python から InterSystems IRIS クラ
 <br>
 > **英語ですが、オンラインコースもあります**
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Native%20API%20for%20Python" target="_blank">ビデオ（英語）:Using the Native API for Python</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Native%20API%20for%20Python-JA" target="_blank">🎬 Native SDK for Python の使用</a>
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Python%20QS" target="_blank">演習環境付き演習（英語／ビデオに日本語字幕あり）:Python QuickStart</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Python%20QS-JA" target="_blank">🛠️ Python クイックスタート</a>
 >
 >    InterSystems IRIS® data platform は、軽量な Native SDK for Python をサポートし Python アプリケーションが InterSystems IRIS データベースと直接対話できるようにします。この SDK は、Native API for Python を提供しアプリケーションは、グローバルとして知られる InterSystems IRIS 内の基礎となるデータ構造にアクセスしたり、InterSystems ObjectScript のメソッドやルーチンを呼び出したりすることができます。 
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=PythonMultiModel" target="_blank">体験環境付き演習（英語／ビデオに日本語字幕あり）Interacting with Data in Python Using Multiple Data Models</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=PythonMultiModel-JA" target="_blank">🛠️ 複数のデータモデルを使用して Python でデータとやり取りする</a>
 >    
 >    InterSystems IRIS® data platform のマルチモデル・アーキテクチャをお試しください。
 >
@@ -208,7 +210,7 @@ InterSystems Python SDK を使用して、Python から InterSystems IRIS クラ
 >
 >    Python では、Native API を使用して InterSystems IRIS に接続し、グローバルを使用してデータを操作できます。もう 1 つのオプションは、PyODBC で接続し業界標準の SQL を使用してデータにアクセスする方法です。この場合、データはリレーショナル・テーブルとしてモデル化されます。
 >
-> - <a href="https://learning.intersystems.com/course/view.php?name=Using%20Python%20with%20InterSystems%20IRIS" target="_blank">ビデオ（英語）：Evaluating Python Development Strategies</a>
+> - <a href="https://learning.intersystems.com/course/view.php?name=Using%20Python%20with%20InterSystems%20IRIS-JA" target="_blank">🎬 Python 開発戦略の評価</a>
 {: .block-tip}
 
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=BEXTSERV_coding" target="_blank">ドキュメント：外部言語の操作</a>

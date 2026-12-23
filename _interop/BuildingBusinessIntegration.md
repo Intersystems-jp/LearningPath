@@ -11,14 +11,16 @@ InterSystems 製品の相互運用性（Interoperability）フレームワーク
 
 このパスでは、統合（インテグレーション）の基本を学び組み込みオプションやカスタムオプションを使用してデータを送信、受信、処理、変換する方法を確認できます。
 
-[1. <img src="./assets/icons/1.png" width="40%"/>](#1-)
+日本語のオンラインラーニング：<a href="https://learning.intersystems.com/course/view.php?name=InteroperabilityForBusiness-JA" target="_blank">🧭 InterSystems IRIS でビジネス統合を構築する</a>
 
-[2. <img src="./assets/icons/BIntegration2.png" width="40%"/>](#2-)
+[1. はじめに](#sec-1)
 
-[3. <img src="./assets/icons/BIntegration3.png" width="40%"/>](#3-)
+[2. 処理とデータ変換](#sec-2)
+
+[3. カスタムコンポーネントの開発](#sec-3)
 
 ---
-## 1. <img src="./assets/icons/1.png" width="70%"/>
+## 1. はじめに {#sec-1}
 
 最初に、IRISのInteroperability（相互運用性）機能でどのようなことができ、どのような開発が必要になるかについて確認します。
 
@@ -35,7 +37,7 @@ InterSystems 製品の相互運用性（Interoperability）フレームワーク
 
 > **英語ビデオやオンラインコースもあります**
 >
-> - <a href="https://learning.intersystems.com/course/view.php?name=Interop%20QS" target="_blank">体験環境付き演習：Receiving and Routing Data in a Production</a>
+> - <a href="https://learning.intersystems.com/course/view.php?name=Interop%20QS-JA" target="_blank">🛠️ プロダクションでのデータ受信とルーティング</a>
 >
 >   システム間でのデータ共有は、InterSystems IRIS data platform ほど、簡単なものはありません。複数システムからデータを収集し、定義したロジックに従ってメッセージをルーティングし、共通のプロトコルと複数の言語を使って接続します。InterSystems IRIS では、以下のことが可能です。
 >   - メタデータ、またはメッセージの内容に基づいてメッセージをルーティング
@@ -48,13 +50,13 @@ InterSystems 製品の相互運用性（Interoperability）フレームワーク
 >
 >   - <a href="http://github.com/intersystems/Samples-Integration-RedLights" target="_blank">演習内容</a>
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Integration%20Architecture" target="_blank">オンラインコース（英語）：Integration Architecture</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Integration%20Architecture-JA" target="_blank">🎓 インテグレーションアーキテクチャ</a>
 >
 >    InterSystems IRIS® data platform、InterSystems HealthShare® の統合機能の基本的なアーキテクチャを学習します。これらのコンポーネントを通じてデータがどのように流れ、システム間の相互運用が可能になるかを学びます。
 {: .block-tip}
 
 ---
-## 2. <img src="./assets/icons/BIntegration2.png" width="70%"/>
+## 2. 処理とデータ変換 {#sec-2}
 InterSystems IRIS に組み込まれているグラフィカル・ツールを使用して、メッセージを取り込み、正しい形式で下流のシステムに渡します。
 
 - 記事：<a href="https://jp.community.intersystems.com/node/494326" target="_blank">レコードマップで何ができるか？</a>
@@ -173,19 +175,19 @@ function ボタンをクリックして、Convert Date Timeを選択します。
 ルール エディタの使用方法についてより詳しくは、ドキュメントをご参照ください。
 </div>
 </details>
-※新エディタでの解説ビデオ：<a href="https://learning.intersystems.com/course/view.php?name=Setting%20Up%20Business%20Rules" target="_blank">（英語）:Setting Up Business Rules</a>
+※新エディタでの解説ビデオ：<a href="https://learning.intersystems.com/course/view.php?name=Setting%20Up%20Business%20Rules-JA" target="_blank">🎬 ビジネスルールの設定</a>
 <br>
 
 > **英語ビデオやオンラインコースもあります**
->- <a href="https://learning.intersystems.com/enrol/index.php?id=1094" target="_blank">ビデオ（英語）：Record Mapper Introduction</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Record%20Mapper%20Intro-JA" target="_blank">🎬 レコード・マッパーの概要</a>
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Building%20BPL%20Business%20Processes" target="_blank">オンラインコース（英語）:Building BPL Business Processes</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Building%20BPL%20Business%20Processes-JA" target="_blank">🎓 BPL ビジネス・プロセスの構築</a>
 >
 >    管理ポータルのビジネス・プロセス・デザイナーを使用して、BPL ビジネス・プロセスを構築する方法を学びます。このコースには、6 つのインストラクションレッスンといくつかのクイズ問題が含まれています。
 >
 >    このオンラインコース受講に必要な前提知識は以下の通りです（コンポーネントそれぞれの役割とプロダクション構成の画面操作ができること＋ビジネスオペレーションの作成方法を知っていること）。
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Data%20Transformations%20Basics" target="_blank">オンラインコース（英語）:Data Transformations Basics</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Data%20Transformations%20Basics-JA" target="_blank">🎓 データ変換の基本</a>
 >
 >   グラフィカルな管理ポータル・インタフェースを使用して、データ変換を作成する方法を学びます。フィールドをマップする方法、フィールドを変更する関数を使用する方法、およびフィールドの値としてリテラルを使用する方法をご覧ください。最後に、変換をテストして実装する方法を学びます。
 >
@@ -193,7 +195,7 @@ function ボタンをクリックして、Convert Date Timeを選択します。
 {: .block-tip}
 
 ---
-## 3. <img src="./assets/icons/BIntegration3.png" width="70%"/>
+## 3. カスタムコンポーネントの開発 {#sec-3}
 
 プロダクションですぐに使える機能をの他に、ニーズに合わせて ObjectScript を使用してカスタムコンポーネントを作成することができます。
 
@@ -207,8 +209,8 @@ function ボタンをクリックして、Convert Date Timeを選択します。
 > **英語ビデオやオンラインコースもあります**
 >- <a href="https://learning.intersystems.com/course/view.php?name=Custom%20Messages" target="_blank">ビデオ（英語）：Building Custom Production Messages
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Building%20Custom%20Business%20Operations" target="_blank">オンラインコース（英語）：Building Custom Business Operations</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Building%20Custom%20Business%20Operations-JA" target="_blank">🎓 カスタムビジネスオペレーションの構築</a>
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Building%20Custom%20Business%20Services" target="_blank">オンラインコース（英語）:Building Custom Business Services (1h 30m)</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Building%20Custom%20Business%20Services-JA" target="_blank">🎓 カスタム・ビジネス・サービスの構築</a>
 {: .block-tip}
 

@@ -15,19 +15,19 @@ HL7® FHIR® を世界をリードするヘルスケアデータ標準にして�
 最後に、FHIR データモデルの実習を行った後 FHIRについてよくある質問についてもお答えします。
 
 
-[1. <img src="./assets/icons/FHIR/Intro1.png" width="40%"/>](#1-)
+[1. FHIRのコンセプトを理解する](#sec-1)
 
-[2. <img src="./assets/icons/FHIR/Intro2.png" width="40%"/>](#2-)
+[2. FHIRの仕様を探る](#sec-2)
 
-[3. <img src="./assets/icons/FHIR/Intro3.png" width="40%"/>](#3-)
+[3. FHIRリソースの構造を理解する](#sec-3)
 
-[4. <img src="./assets/icons/FHIR/Intro4.png" width="40%"/>](#4-)
+[4. FHIRデータモデルを構築する](#sec-4)
 
-[5. <img src="./assets/icons/FHIR/Intro5.png" width="40%"/>](#5-)
+[5. FHIRの実践を理解する](#sec-5)
 
 ---
 
-## 1. <img src="./assets/icons/FHIR/Intro1.png" width="70%"/>
+## 1. FHIRのコンセプトを理解する {#sec-1}
 
 FHIRデータ標準を利用することで相互運用性をどのように向上させることができるか、ビデオを利用してを学習します。
 
@@ -84,7 +84,7 @@ FHIR 規格の詳細については、InterSystems のラーニングサイト�
 
 ---
 
-## 2. <img src="./assets/icons/FHIR/Intro2.png" width="70%"/>
+## 2. FHIRの仕様を探る {#sec-2}
 
 HL7® FHIR® ヘルスケアデータ標準の概要とウェブサイトのナビゲート方法を学習します。
 
@@ -107,7 +107,7 @@ HL7® FHIR® ヘルスケアデータ標準の概要とウェブサイトのナ�
 {: .block-tip}
 
 ---
-## 3. <img src="./assets/icons/FHIR/Intro3.png" width="70%"/>
+## 3. FHIRリソースの構造を理解する {#sec-3}
 個々の FHIR リソースの構造、データ表現の一貫性を可能にするデータ型と用語バインディングについて、FHIR 標準仕様のウェブサイトを使用しながら確認します。
 
 - ビデオ（英語）：Understanding the Structure of HL7 FHIR Resources
@@ -133,7 +133,7 @@ HL7® FHIR® ヘルスケアデータ標準の概要とウェブサイトのナ�
 <br>
 
 ---
-## 4. <img src="./assets/icons/FHIR/Intro4.png" width="70%"/>
+## 4. FHIRデータモデルを構築する {#sec-4}
 
 FHIRプロファイルと実装ガイド、FHIR shorthand を詳しく確認し、FHIR データアーキテクチャを理解します。
 
@@ -175,7 +175,7 @@ FHIRプロファイルと実装ガイド、FHIR shorthand を詳しく確認し�
 
 ---
 
-## 5. <img src="./assets/icons/FHIR/Intro5.png" width="70%"/>
+## 5. FHIRの実践を理解する {#sec-5}
 医療システム間のセマンティック相互運用性について学び、FHIR分野で最もよくある質問を確認します。
 
 - （ビデオ：英語）<a href="https://learning.intersystems.com/course/view.php?id=2203" target="_blank">Achieving True Interoperability in Healthcare Systems</a> 

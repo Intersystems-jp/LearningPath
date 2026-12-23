@@ -9,21 +9,23 @@ InterSystems IRIS® data platform の利用可能なツールや InterSystems IR
 
 これから InterSystems 製品を利用される開発者を対象に構成されています。
 
+日本語のオンラインラーニング：<a href="https://learning.intersystems.com/totara/program/view.php?id=216" target="_blank">🧭 InterSystems IRIS 実装者向け基礎</a>
+
 学習項目詳細は以下の通りです。
 
-[1. <img src="./assets/icons/1-IRIS.png" width="40%"/>](#1-)
+[1. InterSystems IRIS とは？](#sec-1)
 
-[2. <img src="./assets/icons/2-serversideapp-better-dicision.png" width="40%"/>](#2-)
+[2. サーバサイドアプリケーションの構築](#sec-2)
 
-[3. <img src="./assets/icons/3-integration.png" width="40%"/>](#3-)
+[3. 他システムとの統合](#sec-3)
 
-[4. <img src="./assets/icons/5-access-multilanguage.png" width="40%"/>](#5-)
+[4. データを利用する](#sec-4)
 
-[5. <img src="./assets/icons/6-APIManagement.png" width="40%"/>](#6-)
+[5. APIの管理](#sec-5)
 
-[6. <img src="./assets/icons/7-Analytics.png" width="40%"/>](#7-)
+[6. データ分析](#sec-6)
 
-[7. <img src="./assets/icons/8-performance.png" width="40%"/>](#8-)
+[7. パフォーマンスとスピードの最適化](#sec-7)
 
 
 このパスの他に、以下講師付きクラスルームトレーニングコースの受講を推奨いたします。
@@ -38,7 +40,7 @@ InterSystems IRIS® data platform の利用可能なツールや InterSystems IR
 
 ---
 
-## 1. <img src="./assets/icons/1-IRIS.png" width="70%"/>
+## 1. InterSystems IRIS とは？ {#sec-1}
 
 InterSystems IRIS®データ・プラットフォームは、信頼性の高い統一プラットフォームで重要なアプリケーションを迅速に開発・デプロイすることを可能にします。
 
@@ -157,7 +159,7 @@ InterSystems は、世界で最も重要なアプリケーションを支える�
 </details>
 
 ---
-## 2. <img src="./assets/icons/2-serversideapp-better-dicision.png" width="70%"/>
+## 2. サーバサイドアプリケーションの構築 {#sec-2}
 
 InterSystems 製品の組み込み言語である InterSystems ObjectScript を使用して、新しいクラスの作成、オブジェクトの操作、SQL クエリの実行について学習します。
 
@@ -255,17 +257,17 @@ InterSystems 製品の場合、データベース・ファイルにはデータ�
 
 > **英語のみとなりますが、以下のオンラインコースもあります。**
 >
-> - <a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Class" target="_blank">オンラインコース（英語）：Creating an InterSystems Class Definition in VS Code</a>
+> - <a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Class-JA" target="_blank">🎓 VS Code で InterSystems のクラス定義を作成する</a>
 >
-> - <a href="https://learning.intersystems.com/course/view.php?name=Cach%C3%A9%20ObjectScript%20Basics" target="_blank">オンラインコース（英語）:InterSystems ObjectScript Basics</a>
+> - <a href="https://learning.intersystems.com/course/view.php?name=Cach%C3%A9%20ObjectScript%20Basics-JA" target="_blank">🎓 InterSystems ObjectScriptの基礎</a>
 >
-> - <a href="https://learning.intersystems.com/enrol/index.php?id=2523" target="_blank">オンラインコース（英語）:InterSystems IRIS Objects Introduction
+> - <a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Objects%20Introduction-JA" target="_blank">🎓 InterSystems IRIS オブジェクト入門</a>
 >
-> - <a href="https://learning.intersystems.com/course/view.php?name=Cach%C3%A9%20SQL%20Overview" target="_blank">オンラインコース（英語）：InterSystems SQL Overview</a>
+> - <a href="https://learning.intersystems.com/course/view.php?name=Cach%C3%A9%20SQL%20Overview-JA" target="_blank">🎓 InterSystems SQL 概要</a>
 >
-> - <a href="https://learning.intersystems.com/course/view.php?name=JSON%20in%20IRIS" target="_blank">オンラインコース（英語）:Using JSON in InterSystems IRIS</a>
+> - <a href="https://learning.intersystems.com/course/view.php?name=JSON%20in%20IRIS-JA" target="_blank">🎓 InterSystems IRIS で JSON を扱う</a>
 >
-> - <a href="https://learning.intersystems.com/course/view.php?name=Server-Side%20Application%20Exercise" target="_blank">演習環境付き演習（オンラインコース）：Learning Path Exercise: Building a Server-Side Application with InterSystems IRIS</a>
+> - <a href="https://learning.intersystems.com/course/view.php?name=Server-Side%20Application%20Exercise-JA" target="_blank">🛠️ ラーニングパス演習：InterSystems IRIS を使ったサーバーサイド・アプリケーションの構築</a>
 >
 >    InterSystems IRIS® データプラットフォームと InterSystems ObjectScript を使用して小規模なデータベースアプリケーションを作成します。
 >    
@@ -285,7 +287,7 @@ InterSystems Learning Services では、業界標準の認定試験を提供し�
 
 
 ---
-## 3. <img src="./assets/icons/3-integration.png" width="70%"/>
+## 3. 他システムとの統合 {#sec-3}
 
 以下 3 種類の内容を学習できます。
 
@@ -319,7 +321,7 @@ InterSystems IRIS® data platform で RESTful サービスをセットアップ�
 >
 > InterSystems IRIS® data platform で RESTful サービスをセットアップする方法をご紹介します。 API 仕様から始めて、API のバックエンド・ロジックを生成して実装します。 クライアント・アプリケーションを使用して RESTful サービスを呼び出す方法、RESTful サービスを相互運用性プロダクションにアタッチする方法、および API トラフィックをモニターして制御する方法を確認できます。
 >
-> <a href="https://learning.intersystems.com/course/view.php?id=2549" target="_blank">Setting Up RESTful Services</a>
+> <a href="https://learning.intersystems.com/course/view.php?name=REST%20Services-JA" target="_blank">🎓 RESTful サービスのセットアップ</a>
 {: .block-tip}
 
 ### PEXについて
@@ -369,7 +371,7 @@ PEX を使用すると、選択した言語で記述しながら InterSystems IR
 - <a href="https://learning.intersystems.com/course/view.php?name=PEXInteroperabilityProductions" target="_blank">Creating Interoperability Productions Using PEX</a
 
 ---
-## 4. <img src="./assets/icons/5-access-multilanguage.png" width="70%"/>
+## 4. データを利用する {#sec-4}
 
 InterSystems IRIS は、各種言語からアクセスすることができます。よくある使い方としては、他 DB と同様に SQL ベースでアクセスする方法があげられます。
 
@@ -442,7 +444,7 @@ SQL は ISO/ANSI 標準ですが、独自のコマンドと構文を持つ DDL �
 - <a href="dotNetApptoISCProducts.html" target="_blank">.NET アプリケーションと InterSystems 製品の接続</a>
 
 ---
-## 5. <img src="./assets/icons/6-APIManagement.png" width="70%"/>
+## 5. APIの管理 {#sec-5}
 
 ### 1. InterSystems API Managerとは
 InterSystems API Manager は、アプリケーション間のゲートウェイとして機能しトラフィックを監視・制御します。
@@ -657,7 +659,7 @@ API Manager のインスタンスの使用に関する情報およびインス�
 
 ### 3. ハンズオン
 
-<a href="https://learning.intersystems.com/course/view.php?name=IAMExercise" target="_blank">演習環境付き演習（英語）:Hands-On with InterSystems API Manager for Developers</a>
+<a href="https://learning.intersystems.com/course/view.php?name=IAMExercise-JA" target="_blank">🛠️ 開発者向け InterSystems API Manager ハンズオン</a>
 
 InterSystems API Manager を使用して、InterSystems IRIS® data platform 内のコーヒー・メーカー・アプリケーションの API を管理します。
 
@@ -667,7 +669,7 @@ InterSystems API Manager を使用して、InterSystems IRIS® data platform 内
 ✅参考記事：<a href="https://jp.community.intersystems.com/node/493416" target="_blank">ゼロから使いこなす IAM（InterSystems API Manager）</a>
 
 ---
-## 6. <img src="./assets/icons/7-Analytics.png" width="70%"/>
+## 6. データ分析 {#sec-6}
 
 InterSystems IRIS に組み込まれた InterSystems IRIS Business Intelligence は、ほぼリアルタイムの分析を提供します。
 
@@ -757,7 +759,7 @@ InterSystems IRIS® Business Intelligence に含まれる Analyzer ツールは�
 
 ---
 
-✅ <a href="https://learning.intersystems.com/course/view.php?name=IRISBIAnalyzer" target="_blank">ビデオ（英語）:InterSystems IRIS BI: Analyzer</a>
+✅ <a href="https://learning.intersystems.com/course/view.php?name=IRISBIAnalyzer-JA" target="_blank">🎬 InterSystems IRIS BI: アナライザー</a>
 
 <details class="transcript2">
 <summary> ▶日本語字幕 </summary>
@@ -917,11 +919,11 @@ IntegratedMLを使用することで、開発者は使い慣れた SQL 構文を
 <br>
 ✅ インフォグラフィックス（英語）
 
-- <a href="https://learning.intersystems.com/course/view.php?name=Preparing%20Your%20Data" target="_blank">インフォグラフィック（英語）:Preparing Your Data for Machine Learning</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=Preparing%20Your%20Data-JA" target="_blank">📊 機械学習のためのデータ準備</a>
 
     このインフォグラフィックは、データを準備するための基本的なステップと、IntegratedML がそのプロセスをどのように効率化できるかを示しています。データを準備することは、アプリで機械学習を活用するための重要なステップです。
 
-- <a href="https://learning.intersystems.com/course/view.php?name=Machine%20Learning%20Algorithms" target="_blank">インフォグラフィック（英語）:Common Supervised Machine Learning Algorithms</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=Machine%20Learning%20Algorithms-JA" target="_blank">📊 代表的な教師あり機械学習アルゴリズム</a>
 
 <br>
 
@@ -939,9 +941,9 @@ IntegratedMLを使用することで、開発者は使い慣れた SQL 構文を
 <br>
 - <a href="https://www.intersystems.com/jp/integratedml-datarobot-demo/" target="_blank">IntegratedMLとDataRobotの連携</a>
 
-- <a href="https://learning.intersystems.com/course/view.php?name=IntegratedMLReadmissions" target="_blank">ビデオ（英語）：IntegratedML: Predicting Readmissions</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=IntegratedMLReadmissions-JA" target="_blank">🎬 IntegratedML: 再入院を予測する</a>
 
-- <a href="https://learning.intersystems.com/course/view.php?name=HandsOnIntegratedML" target="_blank">演習環境付き演習（英語）:Hands-On with IntegratedML</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=HandsOnIntegratedML-JA" target="_blank">🛠️ IntegratedML ハンズオン</a>
 
     ✅ <a href="https://jp.community.intersystems.com/node/537501" target="_blank">機械学習を試せるチュートリアル（日本語）：IntegratedML</a>
 
@@ -1014,7 +1016,7 @@ InterSystems Reports を使用することで、視覚的に魅力的で理解�
 
     [演習のPDF](https://learning.intersystems.com/pluginfile.php/37146/mod_resource/content/4/ISCReports_ExerciseGuide.pdf)
 
-- <a href="https://learning.intersystems.com/course/view.php?id=2505" target="_blank">ビデオ（英語）：Introduction to InterSystems Reports Designer</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=LogiDesigner-JA" target="_blank">🎬 InterSystems Reports Designer 入門</a>
 
 
 ---
@@ -1040,13 +1042,13 @@ InterSystems IRIS® Adaptive Analytics は、AtScale テクノロジーを使用
 
 
 ---
-## 7. <img src="./assets/icons/8-performance.png" width="70%"/>
+## 7. パフォーマンスとスピードの最適化 {#sec-7}
 
 アプリケーションのパフォーマンスを必要なだけ確保するためには、高性能なインジェストツールでシステムを構成するだけでなく、大量かつ高速なインジェストのためにシャーディングを設定し、フェイルオーバーのためにミラーリングを設定する必要があります。
 
 以下、上記に挙げた機能じついての推奨事項をご説明します。
 
-- <a href="https://learning.intersystems.com/enrol/index.php?id=1545" target="_blank">ビデオ（英語）:InterSystems IRIS Speed Test: High-Volume Ingestion</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=IRISSpeedTest-JA" target="_blank">🎬 InterSystems IRIS スピードテスト: 大量取り込み</a>
 
     InterSystems IRIS® data platform の新しいオープン・ソース・ハイブリッド・トランザクション／アナリティカル・プロセッシング（HTAP）スピード・テスト・デモの使用方法をご紹介します。
     
@@ -1054,11 +1056,11 @@ InterSystems IRIS® Adaptive Analytics は、AtScale テクノロジーを使用
     
     このビデオでは、HTAP スピードテストを使って、InterSystems IRIS のパフォーマンスを MySQL や SAP HANA などの他のデータベースと比較する方法を紹介しています。
 
-- <a href="https://learning.intersystems.com/course/view.php?id=2338" target="_blank">ビデオ（英語）：Identifying the Benefits of Mirroring and High Availability</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=MirroringAdventure-JA" target="_blank">🎬 ミラーリングと高可用性の利点を理解する</a>
 
-- <a href="https://learning.intersystems.com/course/view.php?id=2560" target="_blank">ビデオ（英語／日本語字幕付き）：Introduction to Sharding in InterSystems IRIS
+- <a href="https://learning.intersystems.com/course/view.php?name=Sharding%20in%20IRIS-JA" target="_blank">🎓 InterSystems IRIS におけるシャーディング入門
 
-- <a href="https://learning.intersystems.com/course/view.php?id=2586" target="_blank">ビデオ（英語／日本語字幕付き）：Planning and Deploying a Sharded Cluster</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=Sharding%20Basics-JA" target="_blank">🎓 シャーディングクラスターの計画とデプロイ</a>
 
 - ビデオ（英語）：Finding and Fixing Slow SQL Queries
 
@@ -1135,7 +1137,7 @@ Tune Table の実行とインデックスの追加は、このクエリの効率
 </div>
 </details>
 <br>
-- <a href="https://learning.intersystems.com/course/view.php?id=2533" target="_blank">体験環境付き演習（英語）：Optimizing SQL Queries in InterSystems IRIS</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=OptimizingSQL-JA" target="_blank">🛠️ InterSystems IRIS における SQL クエリの最適化</a>
 
     トレーニングコースで同様の内容をご確認いただけます。
 

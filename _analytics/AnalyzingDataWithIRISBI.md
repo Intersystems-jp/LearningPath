@@ -10,14 +10,16 @@ InterSystems IRIS® Business Intelligence に含まれるアナライザーツ�
 
 このパスでは、InterSystems IRIS® Business Intelligence に含まれるアナライザーツールを使用して、ピボットテーブルとインタラクティブなダッシュボードを作成し、アプリケーションに組み込んだり、レポートに変換する方法を学習します。
 
-[1. <img src="./assets/icons/1.png" width="40%"/>](#1-)
+日本語のオンラインラーニング：<a href="https://learning.intersystems.com/course/view.php?name=BuildingAnalyzer-JA" target="_blank">🧭 InterSystems IRIS BI でデータを分析する</a>
 
-[2. <img src="./assets/icons/BI-Analyzer2.png" width="40%"/>](#2-)
+[1. はじめに](#sec-1)
+
+[2. アナライザの使用](#sec-2)
 
 [3. 次の学習候補](#3-次の学習候補)
 
 ---
-## 1. <img src="./assets/icons/1.png" width="70%"/>
+## 1. はじめに {#sec-1}
 
 キューブの基本を学習します。また、キューブで使用するクエリ（MDXクエリ）と SQL クエリの違いについて学習します。
 
@@ -38,9 +40,9 @@ InterSystems IRIS® Business Intelligence に含まれるアナライザーツ�
 <br>
 
 ---
-## 2. <img src="./assets/icons/BI-Analyzer2.png" width="70%"/>
+## 2. アナライザの使用 {#sec-2}
 
-- <a href="https://learning.intersystems.com/enrol/index.php?id=1734" target="_blank">オンラインコース（英語）:InterSystems IRIS BI: Analyzer</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=IRISBIAnalyzer-JA" target="_blank">🎬 InterSystems IRIS BI: アナライザー</a>
 
     InterSystems IRIS® Business Intelligence の アナライザーツールを使用して、ダッシュボードに表示するピボット・テーブルを作成する方法を説明します。
     

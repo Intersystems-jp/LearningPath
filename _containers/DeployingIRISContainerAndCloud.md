@@ -15,16 +15,16 @@ layout: post
 
 ---
 
-[1. <img src="./assets/icons/Container1.png" width="40%"/>](#1-)
+[1. システムとデプロイの仕様概要](#sec-1)
 
-[2. <img src="./assets/icons/Container2.png" width="40%"/>](#2-)
+[2. クラウドとコンテナのデプロイオプション](#sec-2)
 
-[3. <img src="./assets/icons/Container3.png" width="40%"/>](#3-)
+[3. スケーリングと自動化のためのコンテナ利用](#sec-3)
 
-[4. <img src="./assets/icons/Container4.png" width="40%"/>](#4-)
+[4. InterSystems Kubernetes Operator によるデプロイ](#sec-4)
 
 ---
-## 1. <img src="./assets/icons/Container1.png" width="70%"/>
+## 1. システムとデプロイの仕様概要 {#sec-1}
 
 クラウドまたはコンテナへの InterSystems IRIS のデプロイの準備として、システムとデプロイに必要な内容を決定します。
 
@@ -51,7 +51,7 @@ InterSystems IRIS の新規導入を開始する際には、以下のような�
 ><a href="https://learning.intersystems.com/mod/page/view.php?id=13225" target="_blank">Job Aid: Define system requirements and deployment specifications</a>
 {: .block-tip}
 ---
-## 2. <img src="./assets/icons/Container2.png" width="70%"/>
+## 2. クラウドとコンテナのデプロイオプション {#sec-2}
 
 InterSystems IRIS をコンテナやクラウドに導入するための戦略をご紹介します。
 
@@ -81,7 +81,7 @@ InterSystems IRIS をコンテナやクラウドに導入するための戦略�
 {: .block-tip}
 
 ---
-## 3. <img src="./assets/icons/Container3.png" width="70%"/>
+## 3. スケーリングと自動化のためのコンテナ利用 {#sec-3}
 
 - <a href="https://learning.intersystems.com/enrol/index.php?id=888" target="_blank">ビデオ（英語）:Docker Containers and InterSystems IRIS</a>
 
@@ -121,7 +121,7 @@ InterSystems IRIS をコンテナやクラウドに導入するための戦略�
     - シャードアーキテクチャの自動構成
 
 ---
-## 4. <img src="./assets/icons/Container4.png" width="70%"/>
+## 4. InterSystems Kubernetes Operator によるデプロイ {#sec-4}
 
 Kubernetes は、コンテナのデプロイ、スケーリング、および管理を自動化するためのオーケストレーション・エンジンです。
 
@@ -138,7 +138,7 @@ InterSystems Kubernetes Operator が InterSystems 固有の機能をどのよう
 
     InterSystems Kubernetes Operator を使用して Kubernetes クラスターを拡張する方法、および InterSystems IRIS® data platform インスタンスをデプロイ、アップグレード、拡張する方法をご覧ください。
 
-- <a href="https://learning.intersystems.com/enrol/index.php?id=1962" target="_blank">体験環境付き演習（英語）：Achieving High Availability with InterSystems IRIS and Kubernetes</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=KubernetesExercise" target="_blank">体験環境付き演習（英語）：Achieving High Availability with InterSystems IRIS and Kubernetes</a>
 
     KubernetesをInterSystems IRIS® data platform と組み合わせて使用することで、デプロイメントで高可用性を実現する事ができます。
     

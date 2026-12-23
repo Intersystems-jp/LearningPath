@@ -16,18 +16,18 @@ InterSystems IRIS for Health™ を使用して、FHIR ファサード を作成
 - FHIR 相互運用性アダプタ を使用してFHIR ファサードを設定する。
 
 
-[1. <img src="./assets/icons/FHIR/Second1.png" width="40%"/>](#1-)
+[1. 開始前の準備](#sec-1)
 
-[2. <img src="./assets/icons/FHIR/Second2.png" width="40%"/>](#2-)
+[2. はじめに](#sec-2)
 
-[3. <img src="./assets/icons/FHIR/Second3.png" width="40%"/>](#3-)
+[3. FHIRデータを送信するためのRESTの使用方法](#sec-3)
 
-[4. <img src="./assets/icons/FHIR/Second4.png" width="40%"/>](#4-)
+[4. HL7 FHIRへのデータ変換](#sec-4)
 
-[5. <img src="./assets/icons/FHIR/Second5.png" width="40%"/>](#5-)
+[5. FHIRファサードの作成](#sec-5)
 
 ---
-## 1. <img src="./assets/icons/FHIR/Second1.png" width="70%"/>
+## 1. 開始前の準備 {#sec-1}
 
 FHIR の基本的な知識について確認するため、以下のビデオをご参照ください。
 
@@ -43,7 +43,7 @@ FHIR の基本的な知識について確認するため、以下のビデオを
 {: .block-tip}
 
 ---
-## 2. <img src="./assets/icons/FHIR/Second2.png" width="70%"/>
+## 2. はじめに {#sec-2}
 
 アプリケーションの FHIR 化に必要なアーキテクチャをご紹介します。
 
@@ -102,7 +102,7 @@ FHIR の基本的な知識について確認するため、以下のビデオを
     このアーキテクチャを使用することで、InterSystems サーバーを FHIR サーバーのように扱うことができ、FHIR リポジトリを持たない環境でも FHIR リクエストをサポートできるようになります。
 
 ---
-## 3. <img src="./assets/icons/FHIR/Second3.png" width="70%"/>
+## 3. FHIRデータを送信するためのRESTの使用方法 {#sec-3}
 
 InterSystems の data platform で REST エンドポイントを設定し、REST を使用した FHIR 相互運用性アダプタを使用して外部の FHIR サーバーとやり取りする方法を確認します。
 
@@ -140,7 +140,7 @@ InterSystems の data platform で REST エンドポイントを設定し、REST
 {: .block-warning}
 
 ---
-## 4. <img src="./assets/icons/FHIR/Second4.png" width="70%"/>
+## 4. HL7 FHIRへのデータ変換 {#sec-4}
 
 インターシステムズの標準データフォーマットである SDA について学び、SDA を使用して標準的なヘルスケアフォーマットのデータを FHIR フォーマットに変換する方法を学習します。
 
@@ -159,7 +159,7 @@ InterSystems の data platform で REST エンドポイントを設定し、REST
 
 
 ---
-## 5. <img src="./assets/icons/FHIR/Second5.png" width="70%"/>
+## 5. FHIRファサードの作成 {#sec-5}
 
 ### FHIR JSONフォーマットを簡単に生成できる JSON Templateエンジンについて
 

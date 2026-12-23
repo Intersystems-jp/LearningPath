@@ -14,24 +14,26 @@ JDBC、XEP、Hibernate、Native SDK を使用して、Javaアプリケーショ�
 
 - [.NETアプリケーションとInterSystems製品の接続](dotNetApptoISCProducts.html)
 
-- [Connecting Node.js Application](https://learning.intersystems.com/course/view.php?name=Node.js%20Experience)
+- [🧭 Node.js アプリケーションを InterSystems 製品に接続する](https://learning.intersystems.com/course/view.php?name=Node.js%20Experience-JA)
+
+日本語のオンラインラーニング：<a href="https://learning.intersystems.com/course/view.php?name=Java%20Experience-JA" target="_blank">🧭 JavaアプリケーションをInterSystems製品に接続する</a>
 
 ---
-[1. <img src="./assets/icons/1.png" width="40%"/>](#1-)
+[1. はじめに](#sec-1)
 
-[2. <img src="./assets/icons/Java2.png" width="40%"/>](#2-)
+[2. JDBCを使用したリレーショナルテーブルへアクセスする方法](#sec-2)
 
-[3. <img src="./assets/icons/Java3.png" width="40%"/>](#3-)
+[3. 高いスループットのデータインジェスチョンのためのXEPの使用方法](#sec-3)
 
-[4. <img src="./assets/icons/Java4.png" width="40%"/>](#4-)
+[4. Native SDKの低遅延機能を利用する](#sec-4)
 
-[5. <img src="./assets/icons/Java5.png" width="40%"/>](#5-)
+[5. Hibernateで複雑なデータ構造を扱う](#sec-5)
 
-[6. <img src="./assets/icons/Java6.png" width="40%"/>](#6-)
+[6. Javaからの接続](#sec-6)
 
 
 ---
-## 1. <img src="./assets/icons/1.png" width="70%"/>
+## 1. はじめに {#sec-1}
 
 各 API の利点を確認し、Javaアプリケーションを InterSystems 製品に接続するための方法を確認します。
 
@@ -72,7 +74,7 @@ JDBC、XEP、Native API、Hibernate といったさまざまなオプション�
 </details>
 
 <br>
-✅ <a href="https://learning.intersystems.com/course/view.php?name=Shared%20Memory%20Connection" target="_blank">ビデオ：Using a Java Shared Memory Connection（英語）</a>：別タブで開きます
+✅ <a href="https://learning.intersystems.com/course/view.php?name=Shared%20Memory%20Connection-JA" target="_blank">🎬 Java 共有メモリ接続の使用</a>：別タブで開きます
 
 <details class="transcript2">
 <summary> ▶日本語字幕 </summary>
@@ -105,15 +107,15 @@ InterSystems IRIS のインスタンスを実行しておりそのインスタ�
 </details>
 <br>
 > **英語ですが、オンラインコースもあります**
->- <a href="https://learning.intersystems.com/course/view.php?name=Java%20Connection%20Strategy" target="_blank">Designing a Java Connection Strategy</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Java%20Connection%20Strategy-JA" target="_blank">🎓 Java 接続戦略の設計</a>
 {: .block-tip}
 
 ---
-## 2. <img src="./assets/icons/Java2.png" width="70%"/>
+## 2. JDBCを使用したリレーショナルテーブルへアクセスする方法 {#sec-2}
 
 SQL ベースのリレーショナル・テーブルへのアクセスには JDBC API を使用できます。
 
-✅ <a href="https://learning.intersystems.com/course/view.php?name=JDBC%20and%20InterSystems%20IRIS" target="_blank">ビデオ：Using JDBC with InterSystems IRIS（英語／日本語字幕付き）</a>：別タブで開きます
+✅ <a href="https://learning.intersystems.com/course/view.php?name=JDBC%20and%20InterSystems%20IRIS-JA" target="_blank">🎬 InterSystems IRIS で JDBC を使用する</a>：別タブで開きます
 
 <details class="transcript2">
 <summary> ▶日本語字幕 </summary>
@@ -161,11 +163,11 @@ IRISDataSource() を使用して、InterSystems IRIS に接続します。他の
 ✅ <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=AFL_jdbc" target="_blank">ドキュメント： JDBC とインターシステムズのデータベース</a>
 
 ---
-## 3. <img src="./assets/icons/Java3.png" width="70%"/>
+## 3. 高いスループットのデータインジェスチョンのためのXEPの使用方法 {#sec-3}
 
 XEP を使用して、高性能でリアルタイムのオブジェクトを迅速に格納できます。
 
-✅ <a href="https://learning.intersystems.com/course/view.php?name=Using%20XEP" target="_blank">ビデオ（英語／日本語字幕付き）：Using XEP with Java Applications</a>：別タブで開きます
+✅ <a href="https://learning.intersystems.com/course/view.php?name=Using%20XEP-JA" target="_blank">🎬 Java アプリケーションでの XEP の使用</a>：別タブで開きます
 
 <details class="transcript2">
 <summary> ▶日本語字幕 </summary>
@@ -304,10 +306,10 @@ Java 用 XEP 実装の使用方法を再確認しましょう。
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=AFL_xep" target="_blank">ドキュメント：XEP による Java オブジェクト永続性</a>
 
 ---
-## 4. <img src="./assets/icons/Java4.png" width="70%"/>
+## 4. Native SDKの低遅延機能を利用する {#sec-4}
 Native SDK を使用してIRISのグローバル変数にデータを格納したり、InterSystems IRIS のメソッドまたはルーチンを呼び出します。
 
-- <a href="https://learning.intersystems.com/course/view.php?name=Using%20the%20Native%20API" target="_blank">ビデオ（英語／日本語字幕付き）：Using the Native API for .NET</a>：別タブで開きます。
+- <a href="https://learning.intersystems.com/course/view.php?name=Using%20the%20Native%20API-JA" target="_blank">🎬 Native SDK for Java の使用</a>：別タブで開きます。
 
 
     <details class="transcript2">
@@ -375,7 +377,7 @@ InterSystems IRIS グローバルの構造に精通しており、それらの�
 
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=BJAVNAT_about" target="_blank">ドキュメント：Java Native SDK の概要</a>
 
-- <a href="https://learning.intersystems.com/course/view.php?name=JavaMultiModel" target="_blank">演習（英語）：Interacting with Data In Java Using Multiple Data Models</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=JavaMultiModel-JA" target="_blank">🛠️ 複数のデータモデルを用いたJavaでのデータ操作</a>
 
     InterSystems IRIS® data platform のマルチモデル・アーキテクチャをお試しください。
     
@@ -387,20 +389,20 @@ InterSystems IRIS グローバルの構造に精通しており、それらの�
 
 
 ---
-## 5. <img src="./assets/icons/Java5.png" width="70%"/>
+## 5. Hibernateで複雑なデータ構造を扱う {#sec-5}
 JDBC、XEP、およびネイティブ SDK の組み込みテクノロジに加えて、Hibernate では Java オブジェクトをリレーショナル・テーブルにマッピングできます。
 
-<a href="https://learning.intersystems.com/course/view.php?name=Using%20Hibernate" target="_blank">ビデオ（英語／日本語字幕付き）：Using Hibernate with InterSystems IRIS</a>
+<a href="https://learning.intersystems.com/course/view.php?name=Using%20Hibernate-JA" target="_blank">🎬 InterSystems IRIS で Hibernate を使用する</a>
 
 ※ページ内ビデオは日本語の字幕が付いています。
 
 
 ---
-## 6. <img src="./assets/icons/Java6.png" width="70%"/>
+## 6. Javaからの接続 {#sec-6}
 
 接続方法の利点を確認するため、体験環境を使って演習してみましょう。
 
-- <a href="https://learning.intersystems.com/course/view.php?id=2590" target="_blank">体験環境付き演習（英語）：Stock Trading with Java</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=Java%20Financial%20Play-JA" target="_blank">🛠️ Java による株式取引</a>
 
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=BEXTSERV" target="_blank">ドキュメント：InterSystems 外部サーバの使用法</a>
 

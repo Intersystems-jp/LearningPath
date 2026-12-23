@@ -10,16 +10,16 @@ layout: post
 
 InterSystems ObjectScript の基本的な構文と主要な要素について学習します。
 
-[1. <img src="./assets/icons/O1.png" width="40%"/>](#1-)
+[1. ObjectScript 入門](#sec-1)
 
-[2. <img src="./assets/icons/O2.png" width="40%"/>](#2-)
+[2. コマンドと関数について](#sec-2)
 
-[3. <img src="./assets/icons/O3.png" width="40%"/>](#3-)
+[3. データタイプと変数について](#sec-3)
 
-[4. <img src="./assets/icons/O4.png" width="40%"/>](#4-)
+[4. クラス定義の作成](#sec-4)
 
 ---
-## 1. <img src="./assets/icons/O1.png" width="70%"/>
+## 1. ObjectScript 入門 {#sec-1}
 
 ObjectScript 概要、変数、式、コマンドなど主な機能のいくつかを学習します。
 
@@ -36,7 +36,7 @@ ObjectScript 概要、変数、式、コマンドなど主な機能のいくつ�
 <br>
 > **英語ビデオやオンラインコースもあります**
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Cach%C3%A9%20ObjectScript%20Basics" target="_blank">オンラインコース：InterSystems ObjectScript Basics（英語）</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Cach%C3%A9%20ObjectScript%20Basics-JA" target="_blank">🎓 InterSystems ObjectScriptの基礎</a>
 >
 >    オンラインコースを通して以下の内容を学習できます。
 >    - InterSystems ObjectScript における変数の型付け方法
@@ -51,7 +51,7 @@ ObjectScript 概要、変数、式、コマンドなど主な機能のいくつ�
 
 
 ---
-## 2. <img src="./assets/icons/O2.png" width="70%"/>
+## 2. コマンドと関数について {#sec-2}
 
 演算子と式の記述方法を確認します。また、ObjectScript が提供する関数の利用方法も学習します。
 
@@ -203,7 +203,7 @@ a と b は 0 なので、条件はすべて偽で、c は文字列で始まる�
 
 
 ---
-## 3. <img src="./assets/icons/O3.png" width="70%"/>
+## 3. データタイプと変数について {#sec-3}
 
 ObjectScript の変数の特徴を理解します。また ObjectScript が提供する特殊変数とその使用方法についても学習します。
 
@@ -347,7 +347,7 @@ $HOROLOG のような多くの特殊変数は読み取り専用で、SET コマ�
 <br>
 
 ---
-## 4. <img src="./assets/icons/O4.png" width="70%"/>
+## 4. クラス定義の作成 {#sec-4}
 ObjectScript の基本を学習できましたので、Visual Studio Code を利用してクラス定義を作成します。
 
 以下のビデオでは、クラス定義の作成からインスタンス生成、保存までの流れを確認できます。
@@ -356,7 +356,7 @@ ObjectScript の基本を学習できましたので、Visual Studio Code を利
 <br>
 > **英語のオンラインコースもあります**
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Class" target="_blank">オンラインコース（英語）:Creating an InterSystems Class Definition in VS Code</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Class-JA" target="_blank">🎓 VS Code で InterSystems のクラス定義を作成する</a>
 {: .block-tip}
 
 VSCode用ラーニングパスもあります。<a href="VSCode.html" target="_blank">VS Codeを使用した InterSystems サーバサイドの開発</a>をご参照ください。

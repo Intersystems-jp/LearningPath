@@ -38,27 +38,27 @@ InterSystems 製品を利用したシステム統合処理についての前提�
 
 
 > **英語のオンラインコースもあります**
->- <a href="https://learning.intersystems.com/course/view.php?name=Integration%20Architecture" target="_blank">オンラインコース（英語）：Integration Architecture（英語）</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Integration%20Architecture-JA" target="_blank">🎓 インテグレーションアーキテクチャ</a>
 {: .block-tip}
 
 ---
 
-[1. <img src="./assets/icons/FHIR/Integration1.png" width="40%"/>](#1-)
+[1. FHIR概要](#sec-1)
 
-[2. <img src="./assets/icons/FHIR/Integration2.png" width="40%"/>](#2-)
+[2. HL7 FHIRサーバの作成](#sec-2)
 
-[3. <img src="./assets/icons/FHIR/Integration3.png" width="40%"/>](#3-)
+[3. HL7 FHIRフォーマットへのデータ変換](#sec-3)
 
-[4. <img src="./assets/icons/FHIR/Integration4.png" width="40%"/>](#4-)
+[4. HL7 FHIRインタラクションを利用する](#sec-4)
 
-[5. <img src="./assets/icons/FHIR/Integration5.png" width="40%"/>](#5-)
+[5. エンドポイントのセキュア化](#sec-5)
 
-[6. <img src="./assets/icons/FHIR/Integration6.png" width="40%"/>](#6-)
+[6. API管理](#sec-6)
 
-[7. <img src="./assets/icons/FHIR/Integration7.png" width="40%"/>](#7-)
+[7. ハンズオン](#sec-7)
 
 ---
-## 1. <img src="./assets/icons/FHIR/Integration1.png" width="70%"/>
+## 1. FHIR概要 {#sec-1}
 
 最初に、医療用文書の標準フォーマットとして、また医療相互運用性にとって FHIR が重要である理由を学び、InterSystems IRIS for Health がどのように FHIR インテグレーションとアプリケーション開発をサポートしているかを確認しましょう。
 
@@ -77,7 +77,7 @@ InterSystems 製品を利用したシステム統合処理についての前提�
 {: .block-tip}
 
 ---
-## 2. <img src="./assets/icons/FHIR/Integration2.png" width="70%"/>
+## 2. HL7 FHIRサーバの作成 {#sec-2}
 
 IRIS for Health は、FHIR データを格納する FHIR エンドポイントを作成でき、他の FHIR プロファイルをサポートするように構成することができます。
 
@@ -96,7 +96,7 @@ InterSystems IRIS for Health が受信する HL7® CDA®、CSV、HL7® V2、XML 
 
 
 ---
-## 3. <img src="./assets/icons/FHIR/Integration3.png" width="70%"/>
+## 3. HL7 FHIRフォーマットへのデータ変換 {#sec-3}
 
 InterSystems IRIS for Health を使用して、Summary Document Architecture（SDA）と組み込みの変換を使用して、受信データを FHIR フォーマットに変換します。
 
@@ -149,7 +149,7 @@ JSONテンプレートエンジンを利用して FHIR リソースの JSON を�
 {: .block-warning}
 
 ---
-## 4. <img src="./assets/icons/FHIR/Integration4.png" width="70%"/>
+## 4. HL7 FHIRインタラクションを利用する {#sec-4}
 
 CRUD インタラクションの実行-クライアントアプリケーションからの FHIR リソースの検索や、REST クライアントからの操作のテストなどを確認できます。
 
@@ -215,7 +215,7 @@ FHIR Resource List にアクセスしてパラメータのリストを参照す�
 {: .block-tip}
 
 ---
-## 5. <img src="./assets/icons/FHIR/Integration5.png" width="70%"/>
+## 5. エンドポイントのセキュア化 {#sec-5}
 新しい FHIR サーバーをセットアップする際に、OAuth2.0 でエンドポイントを保護する方法を学習します。
 
 - <a href="https://docs.intersystems.com/irisforhealthlatestj/csp/docbook/DocBook.UI.Page.cls?KEY=HXFHIR_server_auth_oauth" target="_blank">ドキュメント：OAuth2.0認証
@@ -228,7 +228,7 @@ FHIR Resource List にアクセスしてパラメータのリストを参照す�
 
 
 ---
-## 6. <img src="./assets/icons/FHIR/Integration6.png" width="70%"/>
+## 6. API管理 {#sec-6}
 
 InterSystems API Manager を使用して FHIR エンドポイントへのトラフィックを制御する方法と、トラブルシューティングのテクニックを紹介します。
 
@@ -309,7 +309,7 @@ InterSystems API Manager を使えば、これは簡単かつ直感的に実現�
 
 
 ---
-## 7. <img src="./assets/icons/FHIR/Integration7.png" width="70%"/>
+## 7. ハンズオン {#sec-7}
 
 最後の演習では、サンプルのフロントエンドを使って、完全な FHIR アプリケーションを構築するします。
 

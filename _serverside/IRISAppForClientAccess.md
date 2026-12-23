@@ -26,14 +26,14 @@ layout: post
 
 ---
 
-[1. <img src="./assets/icons/WebApp1.png" width="40%"/>](#1-)
+[1. RESTサーバのセットアップ](#sec-1)
 
-[2. <img src="./assets/icons/WebApp2.png" width="40%"/>](#2-)
+[2. JSONデータの入力と生成](#sec-2)
 
-[3. <img src="./assets/icons/WebApp3.png" width="40%"/>](#3-)
+[3. APIの管理](#sec-3)
 
 ---
-## 1. <img src="./assets/icons/WebApp1.png" width="70%"/>
+## 1. RESTサーバのセットアップ {#sec-1}
 InterSystems IRIS で RESTful サービスをセットアップして、Web アプリケーションなどの外部システムから IRIS 内のデータにアクセスできるようにする方法を説明します。
 
 - <a href="https://jp.community.intersystems.com/node/479546" target="_blank">【はじめてのInterSystems IRIS】セルフラーニングビデオ：アクセス編：IRIS で作成する REST サーバの仕組み</a>
@@ -64,13 +64,13 @@ InterSystems IRIS で RESTful サービスをセットアップして、Web ア�
 >   
 >    REST は、メソッドの実行やデータのクエリのためにサーバと対話する信頼性の高い方法です。この演習では、InterSystems IRIS サーバ、Web アプリケーション、ディスパッチ・クラスと実装クラス、および Web クライアントがどのように組み合わされてコーヒー・メーカー会社のフロント・エンド Web サイトが作成されるかを確認していきます。
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=REST%20Services" target="_blank">オンラインコース：Setting Up RESTful Services</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=REST%20Services-JA" target="_blank">🎓 RESTful サービスのセットアップ</a>
 >
 >   InterSystems IRIS® data platform で RESTful サービスをセットアップする方法をご紹介します。API 仕様から始めて API のバックエンド・ロジックを生成して実装します。クライアントアプリケーションを使用して RESTful サービスを呼び出す方法、RESTful サービスを相互運用性プロダクションにアタッチする方法、API トラフィックを監視および制御する方法を説明します
 {: .block-tip}
 
 ---
-## 2. <img src="./assets/icons/WebApp2.png" width="70%"/>
+## 2. JSONデータの入力と生成 {#sec-2}
 
 InterSystems 製品で JSON を操作するときに使用するダイナミックオブジェクト（ダイナミックエンティティ）の利用方法を学習します。
 
@@ -94,7 +94,7 @@ InterSystems 製品で JSON を操作するときに使用するダイナミッ�
 <br>
 
 > **英語ビデオやオンラインコースもあります**
->- <a href="https://learning.intersystems.com/course/view.php?name=JSON%20in%20IRIS" target="_blank">オンラインコース：Using JSON in InterSystems IRIS</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=JSON%20in%20IRIS-JA" target="_blank">🎓 InterSystems IRIS で JSON を扱う</a>
 >
 >   ダイナミックオブジェクトを使用して JSON をモデル化し、InterSystems IRIS® data platform で JSON データを扱う方法を学習します。
 >
@@ -105,7 +105,7 @@ InterSystems 製品で JSON を操作するときに使用するダイナミッ�
 
 
 
-## 3. <img src="./assets/icons/WebApp3.png" width="70%"/>
+## 3. APIの管理 {#sec-3}
 
 InterSystems API Manager は、アプリケーション間のゲートウェイとして機能しトラフィックを監視・制御します。
 
@@ -172,5 +172,5 @@ InterSystems API Manager を使えば、これは簡単かつ直感的に実現�
 <br>
 
 > **英語のオンラインラーニングもあります**
->- <a href="https://learning.intersystems.com/course/view.php?id=2571" target="_blank">Hands-On with InterSystems API Manager for Developers</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=IAMExercise-JA" target="_blank">🛠️ 開発者向け InterSystems API Manager ハンズオン</a>
 {: .block-tip}

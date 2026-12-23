@@ -17,18 +17,18 @@ layout: post
 
 ---
 
-[1. <img src="./assets/icons/GenAI1.png" width="40%"/>](#1-)
+[1. 生成 AI を知ろう](#sec-1)
 
-[2. <img src="./assets/icons/GenAI2.png" width="40%"/>](#2-)
+[2. 生成 AI との対話](#sec-2)
 
-[3. <img src="./assets/icons/GenAI3.png" width="40%"/>](#3-)
+[3. AI の責任ある利用について学ぶ](#sec-3)
 
-[4. <img src="./assets/icons/GenAI4.png" width="40%"/>](#4-)
+[4. 生成 AI をシステムに統合する](#sec-4)
 
-[5. <img src="./assets/icons/GenAI5.png" width="40%"/>](#5-)
+[5. 学習内容の確認](#sec-5)
 
 ---
-## 1. <img src="./assets/icons/GenAI1.png" width="70%"/>
+## 1. 生成 AI を知ろう {#sec-1}
 
 生成 AI の基本を理解し、他の人工知能との違いを確認します。また、この技術の起源、用途、進化について学習します。
 
@@ -268,7 +268,7 @@ GPT3.5 は昨年 11 月下旬に登場し大流行しました。
 <br>
 
 ---
-## 2. <img src="./assets/icons/GenAI2.png" width="70%"/>
+## 2. 生成 AI との対話 {#sec-2}
 
 生成 AI との対話を改善するためのプロンプト・エンジニアリングのテクニックを学び、演習でこれらのテクニックのいくつかを試してみましょう。
 
@@ -296,7 +296,7 @@ GPT3.5 は昨年 11 月下旬に登場し大流行しました。
     最初にビデオをご覧いただき、その後、演習環境を利用して演習を進めてみてください。
 
 ---
-## 3. <img src="./assets/icons/GenAI3.png" width="70%"/>
+## 3. AI の責任ある利用について学ぶ {#sec-3}
 
 生成 AI の安全で責任ある使用を保証するために InterSystems が行っている内容をご説明します。また、データの偏りを避けるためのベストプラクティスについて学習します。
 
@@ -319,7 +319,7 @@ GPT3.5 は昨年 11 月下旬に登場し大流行しました。
 <br>
 ---
 
-## 4. <img src="./assets/icons/GenAI4.png" width="70%"/>
+## 4. 生成 AI をシステムに統合する {#sec-4}
 
 生成 AI が使用するためのデータの準備方法と、RAG アーキテクチャが適切な応答を生成する方法をご覧ください。
 
@@ -383,7 +383,7 @@ InterSystems IRIS のベクター検索と、ベクター・ストレージを�
 <br>
 
 ---
-## 5. <img src="./assets/icons/GenAI5.png" width="70%"/>
+## 5. 学習内容の確認 {#sec-5}
 
 このパスの小テストを受け、デジタルバッジを獲得しましょう。
 

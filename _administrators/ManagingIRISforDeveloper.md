@@ -12,19 +12,19 @@ InterSystems IRIS® data platform とその他のインターシステムズ製�
 
 ---
 
-[1. <img src="./assets/icons/1.png" width="40%"/>](#1-)
+[1. はじめに](#sec-1)
 
-[2. <img src="./assets/icons/d2.png" width="40%"/>](#2-)
+[2. セキュリティ管理](#sec-2)
 
-[3. <img src="./assets/icons/d3.png" width="40%"/>](#3-)
+[3. ログの監視](#sec-3)
 
-[4. <img src="./assets/icons/d4.png" width="40%"/>](#4-)
+[4. 高可用性の維持](#sec-4)
 
 [5. 次は？](#5-次は)
 
 ---
 
-## 1. <img src="./assets/icons/1.png" width="70%"/>
+## 1. はじめに {#sec-1}
 InterSystems IRIS のアーキテクチャと、システム管理に役立つツールについてご紹介します。
 
 
@@ -83,7 +83,7 @@ SQL オプションを使用すると、テーブル、ビュー、プロシー�
 
 ---
 
-## 2. <img src="./assets/icons/d2.png" width="70%"/>
+## 2. セキュリティ管理 {#sec-2}
 
 ユーザーを作成し、対応するロールに接続することで、必要なものにはロールベースでアクセスできるようにし、ロールに関係のないデータやツールへのアクセスを禁止します。次に、データベースを暗号化することで安全なデータを確保する方法をご覧ください。
 
@@ -130,7 +130,7 @@ InterSystems のオンラインコース開発者のデレクです。このビ�
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=ROARS_encrypt" target="_blank">ドキュメント：暗号化</a>
 
 ---
-## 3. <img src="./assets/icons/d3.png" width="70%"/>
+## 3. ログの監視 {#sec-3}
 ログを使用してエラーを早期に特定し、問題をトラブルシューティングする方法をご覧ください。
 
 ### アプリケーションエラーログ
@@ -175,7 +175,7 @@ InterSystems のオンラインコース開発者のデレクです。このビ�
 
 ---
 
-## 4. <img src="./assets/icons/d4.png" width="70%"/>
+## 4. 高可用性の維持 {#sec-4}
 冗長性と自動監視を組み込むことで、システムを効果的に稼働させ続ける方法を学びましょう。
 
 ### バックアップとリストア（シリーズ記事）
@@ -213,7 +213,7 @@ InterSystems のオンラインコース開発者のデレクです。このビ�
 ## 5. 次は？
 学習を継続する場合は以下のリソースが最適です。
 
-- <a href="https://learning.intersystems.com/enrol/index.php?id=1945" target="_blank">演習環境（英語ページ）:Performing Common InterSystems IRIS Management Tasks</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=ManagingIRISExercise" target="_blank">演習環境（英語ページ）:Performing Common InterSystems IRIS Management Tasks</a>
 
     IRISのインストールをお試しいただけます（Ubuntuを利用）。また、インストール後にデータベースキャッシュサイズとジャーナル設定をいくつか変更します。
 

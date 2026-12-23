@@ -16,17 +16,17 @@ Retrieval-Argumented Generation（RAG）をマスターすることで、<a href
 
 ---
 
-[1. <img src="./assets/icons/GenAIDev1.png" width="40%"/>](#1-)
+[1. RAGを始める](#sec-1)
 
-[2. <img src="./assets/icons/GenAIDev2.png" width="40%"/>](#2-)
+[2. アプリケーションの開発を始める](#sec-2)
 
-[3. <img src="./assets/icons/GenAIDev3.png" width="40%"/>](#3-)
+[3. 重要なコンセプトをより深く掘り下げる](#sec-3)
 
-[4. <img src="./assets/icons/GenAIDev4.png" width="40%"/>](#4-)
+[4. 学習内容の確認](#sec-4)
 
 
 ---
-## 1. <img src="./assets/icons/GenAIDev1.png" width="70%"/>
+## 1. RAGを始める {#sec-1}
 
 生成 AI アプリケーションを計画する手順を学び、RAG が AI アプリケーションの精度をどのように向上させるかについて理解を深めてください。
 
@@ -48,7 +48,7 @@ Retrieval-Argumented Generation（RAG）をマスターすることで、<a href
 <br>
 
 ---
-## 2. <img src="./assets/icons/GenAIDev2.png" width="70%"/>
+## 2. アプリケーションの開発を始める {#sec-2}
 
 RAG アプリケーションの開発を開始するために、ツールと環境を設定します。
 
@@ -67,7 +67,7 @@ RAG アプリケーションの開発を開始するために、ツールと環�
 <br>
 
 ---
-## 3. <img src="./assets/icons/GenAIDev3.png" width="70%"/>
+## 3. 重要なコンセプトをより深く掘り下げる {#sec-3}
 
 プロンプトを作成するエージェントやベクトルの Embedding など、堅牢な RAG アプリケーションの背後にある技術的コンセプトについて詳しく学びます。
 
@@ -87,7 +87,7 @@ RAG アプリケーションの開発を開始するために、ツールと環�
 <br>
 
 ---
-## 4. <img src="./assets/icons/GenAIDev4.png" width="70%"/>
+## 4. 学習内容の確認 {#sec-4}
 
 このパスの小テストを受け、デジタルバッジを獲得しましょう。
 

@@ -8,17 +8,17 @@ VS Code を使用した InterSystems® 製品の開発方法をご紹介しま�
 
 複数の InterSystems サーバでの作業、クライアントサイドまたはサーバサイドでのクラス編集、InterSystems ターミナルへのアクセスなどをご確認いただけます。
 
-[1. <img src="./assets/icons/vscode1.png" width="40%"/>](#1-)
+[1. VSCodeのインストールと設定](#sec-1)
 
-[2. <img src="./assets/icons/vscode2.png" width="40%"/>](#2-)
+[2. ワークスペースの設定](#sec-2)
 
-[3. <img src="./assets/icons/vscode3.png" width="40%"/>](#3-)
+[3. InterSystems Serverで開発する](#sec-3)
 
-[4. <img src="./assets/icons/vscode4.png" width="40%"/>](#4-)
+[4. あなたの知識の評価](#sec-4)
 
 ---
 
-## 1. <img src="./assets/icons/vscode1.png" width="70%"/>
+## 1. VSCodeのインストールと設定 {#sec-1}
 
 VS Code のインストール方法、インターフェイスの使用方法、および VS Code を InterSystems インスタンスに接続する方法を確認できます。
 
@@ -41,7 +41,7 @@ ObjectScript　用エクステンションを使用することで、フルス�
 
 ---
 
-## 2. <img src="./assets/icons/vscode2.png" width="70%"/>
+## 2. ワークスペースの設定 {#sec-2}
 
 コーディングを始める前に、VS Codeでワークスペースを設定する方法を学びましょう。
 
@@ -77,7 +77,7 @@ ObjectScript　用エクステンションを使用することで、フルス�
 
 ---
 
-## 3. <img src="./assets/icons/vscode3.png" width="70%"/>
+## 3. InterSystems Serverで開発する {#sec-3}
 
 クラス定義の作成、InterSystems ターミナルのオープン、クラスのインポートおよびエクスポート、デバッガの実行など、VS Code での基本的な開発タスクの実行方法を確認できます。
 
@@ -95,7 +95,7 @@ ObjectScript　用エクステンションを使用することで、フルス�
 >
 >- <a href="https://learning.intersystems.com/course/view.php?name=VSCodeClasses" target="_blank">ビデオ（英語）：Working with Classes in VS Code for Client-Side Editing</a>
 >
->- <a href="https://learning.intersystems.com/course/view.php?id=2563" target="_blank">オンラインコース（英語）:Creating an InterSystems Class Definition in VS Code</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Class-JA" target="_blank">🎓 VS Code で InterSystems のクラス定義を作成する</a>
 >
 >    クラス定義の構造と基本構文、および VS Code での InterSystems クラス定義の開発方法を学習します。また、プロパティ、パラメータ、メソッドなどのクラス・メンバの定義方法についても学習します。
 > 
@@ -103,7 +103,7 @@ ObjectScript　用エクステンションを使用することで、フルス�
 {: .block-tip}
 
 ---
-## 4. <img src="./assets/icons/vscode4.png" width="70%"/>
+## 4. あなたの知識の評価 {#sec-4}
 
 この最終評価で学習した内容を復習し、デジタルバッジを獲得しましょう！問題にアクセスするためには、USラーニングサービスのパスのチェックボックスを全て✅する必要があります。
 

@@ -9,32 +9,32 @@ InterSystems IRIS® data platform の基礎と、システム管理者が製品�
 
 このコースを修了すると、通常の操作やトラブルシューティングにインターシステムズのドキュメントを読めばわかる程度の知識が身に付きます。
 
-[1. <img src="./assets/icons/1.png" width="40%"/> ](#1-)
+[1. はじめに](#sec-1)
 
-[2. <img src="./assets/icons/2.png" width="40%"/> ](#2-)
+[2. ローカル／クラウドへのインストール](#sec-2)
 
-[3. <img src="./assets/icons/3.png" width="40%"/> ](#3-)
+[3. InterSystems IRISの構成](#sec-3)
 
-[4. <img src="./assets/icons/4.png" width="40%"/> ](#4-)
+[4. セキュリティの構成と管理](#sec-4)
 
-[5. <img src="./assets/icons/5.png" width="40%"/> ](#5-)
+[5. システムの監視](#sec-5)
 
-[6. <img src="./assets/icons/6.png" width="40%"/> ](#6-)
+[6. ユーザとシステムプロセスの管理](#sec-6)
 
-[7. <img src="./assets/icons/7.png" width="40%"/> ](#7-)
+[7. パフォーマンスとスケーラビリティの向上](#sec-7)
 
-[8. <img src="./assets/icons/8.png" width="40%"/> ](#8-)
+[8. システムの継続性を実現する方法](#sec-8)
 
-[9. <img src="./assets/icons/9.png" width="40%"/> ](#9-)
+[9. InterSystems IRISのアップグレード](#sec-9)
 
-[10. <img src="./assets/icons/10.png" width="40%"/> ](#10-)
+[10. システムのトラブルシューティング](#sec-10)
 
-[11. <img src="./assets/icons/11.png" width="40%"/> ](#11-)
+[11. 演習](#sec-11)
 
 [12. 次は？](#12-次は)
 
 ---
-## 1. <img src="./assets/icons/1.png" width="70%"/>
+## 1. はじめに {#sec-1}
 
 はじめに、InterSystems IRIS 概要と、その基盤となる基本アーキテクチャについてご紹介します。
 
@@ -74,7 +74,7 @@ InterSystems IRIS® data platform の基礎と、システム管理者が製品�
 <br>
 > **日本語字幕ありの英語ビデオもあります**
 >
->✅ <a href="https://learning.intersystems.com/course/view.php?name=Interop%20QS" target="_blank">ビデオ（英語）:Integration overview:Receiving and Routing Data in a Production</a>
+>✅ <a href="https://learning.intersystems.com/course/view.php?name=Interop%20QS-JA" target="_blank">🛠️ プロダクションでのデータ受信とルーティング</a>
 {: .block-tip}
 
 
@@ -89,7 +89,7 @@ InterSystems IRIS® data platform の基礎と、システム管理者が製品�
 {: .block-tip}
 
 ---
-## 2. <img src="./assets/icons/2.png" width="70%"/>
+## 2. ローカル／クラウドへのインストール {#sec-2}
 
 InterSystems IRIS では、製品をインストールする場所を選択できます。InterSystems IRIS のインストール、インスタンスの起動と停止、基本設定、およびアプリケーションに必要な場合は Web サーバのインストール方法について説明します。
 
@@ -142,7 +142,7 @@ InterSystems IRIS コンテナ・イメージからコンテナを開始する�
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=GSA_license_update_key" target="_blank">ドキュメント：ライセンス・キーの有効化</a>
 
 ---
-## 3. <img src="./assets/icons/3.png" width="70%"/>
+## 3. InterSystems IRISの構成 {#sec-3}
 最初に、ネームスペースとデータベースを作成し、基礎となるデータ構造とどのような関係があるかを学習します。次に、構成パラメータ・ファイル（CPF）、メモリ、およびアラートの構成を学習します。
 
 ### システム
@@ -191,7 +191,7 @@ InterSystems IRIS コンテナ・イメージからコンテナを開始する�
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=GSA_manage_databases" target="_blank">ドキュメント：ローカルデータベースの管理</a>
 
 ---
-## 4. <img src="./assets/icons/4.png" width="70%"/>
+## 4. セキュリティの構成と管理 {#sec-4}
 セキュリティの構成と管理に役立つ製品内のツールと認証オプションを使用して、ユーザーとロールを設定します。
 
 ### 概要
@@ -257,7 +257,7 @@ InterSystems のオンラインコース開発者のデレクです。このビ�
     対象：「2要素認証」
 
 ---
-## 5. <img src="./assets/icons/5.png" width="70%"/>
+## 5. システムの監視 {#sec-5}
 システムの健全性を監視し、潜在的な問題を早期に発見する方法を学びます。
 
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=GCM_monitor#GCM_monitor_tools" target="_blank">ドキュメント：システム監視ツール</a>
@@ -274,7 +274,7 @@ InterSystems のオンラインコース開発者のデレクです。このビ�
 
 
 ---
-## 6. <img src="./assets/icons/6.png" width="70%"/>
+## 6. ユーザとシステムプロセスの管理 {#sec-6}
 プロセス、ロック、ジャーナリングの管理について学習します。
 
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=GSTU_process" target="_blank">ドキュメント：プロセス管理</a>
@@ -324,7 +324,7 @@ InterSystems のオンラインコース開発者のデレクです。このビ�
     - <a href="https://jp.community.intersystems.com/node/542656" target="_blank">IRISジャーナル（z圧縮済み）をCachéにリストアする方法</a>
 
 ---
-## 7. <img src="./assets/icons/7.png" width="70%"/>
+## 7. パフォーマンスとスケーラビリティの向上 {#sec-7}
 パフォーマンス・メトリクスを確認し、SQL クエリを特定して最適化します。次に、Enterprise Cache Protocol (ECP) がどのようにスケーラビリティを向上させるかを確認します。
 
 ### システムのパフォーマンスの測定
@@ -360,7 +360,7 @@ InterSystems のオンラインコース開発者のデレクです。このビ�
 - <a href="https://jp.community.intersystems.com/node/476811" target="_blank">記事：データプラットフォームとパフォーマンス-パート7 パフォーマンス、スケーラビリティ、可用性のためのECP</a>
 
 ---
-## 8. <img src="./assets/icons/8.png" width="70%"/>
+## 8. システムの継続性を実現する方法 {#sec-8}
 ミラーリング、定期的なバックアップ、ジャーナリングによる高可用性の実装方法を学びます。
 
 ### バックアップとリストア（シリーズ記事）
@@ -409,7 +409,7 @@ InterSystems のオンラインコース開発者のデレクです。このビ�
 
 
 ---
-## 9. <img src="./assets/icons/9.png" width="70%"/>
+## 9. InterSystems IRISのアップグレード {#sec-9}
 アップグレード・ガイドおよびリリース・ノートを使用して、InterSystems IRIS をアップグレードする方法をご紹介します。
 
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=GCI_overview" target="_blank">ドキュメント：アップグレードの概要</a>    
@@ -419,7 +419,7 @@ InterSystems のオンラインコース開発者のデレクです。このビ�
 - <a href="https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=PAGE_release" target="_blank">最新リリースノート(英語)</a>
 
 ---
-## 10. <img src="./assets/icons/10.png" width="70%"/>
+## 10. システムのトラブルシューティング {#sec-10}
 
 エラーの早期発見や問題の迅速なトラブルシューティングに役立つ多くのツールについてご紹介します。
 ### アプリケーションエラーログ
@@ -464,7 +464,7 @@ InterSystems のオンラインコース開発者のデレクです。このビ�
 
 
 ---
-## 11. <img src="./assets/icons/11.png" width="70%"/>
+## 11. 演習 {#sec-11}
 あなたのスキルを総動員して、基本的なシステム管理作業を実際にやってみましょう。
 
 - <a href="https://learning.intersystems.com/course/view.php?name=ManagingIRISExercise" target="_blank">演習環境（英語ページ）:Performing Common InterSystems IRIS Management Tasks

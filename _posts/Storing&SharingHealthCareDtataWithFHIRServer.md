@@ -14,7 +14,7 @@ InterSystems FHIR® Server はフルマネージド HL7® FHIR® サーバーで
 
 ## 1. はじめに
 
-- [ビデオ（英語）:What Is InterSystems FHIR Server?](https://learning.intersystems.com/enrol/index.php?id=1755)
+- ビデオ（英語）:What Is InterSystems FHIR Server?（元のURL：`https://learning.intersystems.com/enrol/index.php?id=1755`）
 
     日本のお客さんいるかわからないけど日本語字幕付けてもいいかも
 
@@ -24,19 +24,19 @@ InterSystems FHIR® Server はフルマネージド HL7® FHIR® サーバーで
 
 - [ドキュメント（英語）:Introduction to InterSystems FHIR Server](https://docs.intersystems.com/services/csp/docbook/Doc.View.cls?KEY=FAS_intro#FAS_setup)
 
-- [画面例：Creating a Deployment of InterSystems FHIR Server](https://learning.intersystems.com/course/view.php?id=2143)
+- 画面例：Creating a Deployment of InterSystems FHIR Server（元のURL：`https://learning.intersystems.com/course/view.php?id=2143`）
 
-- [ビデオ（英語）:Backing Up and Restoring InterSystems FHIR Server](https://learning.intersystems.com/enrol/index.php?id=1759)
+- ビデオ（英語）:Backing Up and Restoring InterSystems FHIR Server（元のURL：`https://learning.intersystems.com/enrol/index.php?id=1759`）
 
     サービス上のバックアップ＆リストアの仕方（メニュークリックするだけ）
 
 ## 3. アプリケーションでサービスを利用する
 
-- [ビデオ（英語）Using OAuth 2.0 with InterSystems FHIR Server](https://learning.intersystems.com/enrol/index.php?id=1756)
+- ビデオ（英語）Using OAuth 2.0 with InterSystems FHIR Server（元のURL：`https://learning.intersystems.com/enrol/index.php?id=1756`）
 
     3つのビデオ（OAuth2とは？から）
 
-- [ビデオ（英語）Creating and Using API Keys in InterSystems FHIR Server](https://learning.intersystems.com/enrol/index.php?id=1760)
+- ビデオ（英語）Creating and Using API Keys in InterSystems FHIR Server（元のURL：`https://learning.intersystems.com/enrol/index.php?id=1760`）
 
     APIキーもサービスの画面で作れる
 

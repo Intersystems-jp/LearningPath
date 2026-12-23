@@ -15,14 +15,14 @@ InterSystems ObjectScript で Interoperability（相互運用性機能）のカ�
 
 ※ 講師付きトレーニングコースで学習することもできます👉<a href="https://www.intersystems.com/jp/system-integration-tool/" target="_blank">システム統合機能の使い方</a>
 
-[1. <img src="./assets/icons/InteropC1.png" width="40%"/>](#1-)
+[1. Interoperabilityプロダクションとは](#sec-1)
 
-[2. <img src="./assets/icons/InteropC2.png" width="40%"/>](#2-)
+[2. メッセージの作成](#sec-2)
 
-[3. <img src="./assets/icons/InteropC3.png" width="40%"/>](#3-)
+[3. カスタムコンポーネントのデザイン](#sec-3)
 
 ---
-## 1. <img src="./assets/icons/InteropC1.png" width="70%"/>
+## 1. Interoperabilityプロダクションとは {#sec-1}
 
 最初に、Interoperability のカスタムコンポーネントを利用した開発を体験してみましょう。
 
@@ -34,7 +34,7 @@ InterSystems ObjectScript で Interoperability（相互運用性機能）のカ�
 
 > **英語版体験環境もあります**
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Interop%20QS" target="_blank">体験環境付き演習（英語／日本語字幕あり）：Receiving and Routing Data in a Production</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Interop%20QS-JA" target="_blank">🛠️ プロダクションでのデータ受信とルーティング</a>
 >
 {: .block-tip}
 
@@ -51,7 +51,7 @@ Interoperability 概要について確認される場合は、以下のビデオ
 
 
 ---
-## 2. <img src="./assets/icons/InteropC2.png" width="70%"/>
+## 2. メッセージの作成 {#sec-2}
 
 続いて、プロダクション内のカスタム・コンポーネント間で使用するメッセージの構築方法を確認します。
 
@@ -62,7 +62,7 @@ Interoperability 概要について確認される場合は、以下のビデオ
 {: .block-tip}
 
 ---
-## 3. <img src="./assets/icons/InteropC3.png" width="70%"/>
+## 3. カスタムコンポーネントのデザイン {#sec-3}
 
 プロダクション向けのカスタム・ビジネス・オペレーション、ビジネス・プロセス、ビジネス・サービスを設計、構築する方法を学習します。
 
@@ -84,8 +84,8 @@ Interoperability 概要について確認される場合は、以下のビデオ
 
 > **英語のオンラインコースもあります**
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Building%20Custom%20Business%20Operations" target="_blank">オンラインコース（英語）：Building Custom Business Operations (1h 30m)</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Building%20Custom%20Business%20Operations-JA" target="_blank">🎓 カスタムビジネスオペレーションの構築</a>
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Building%20BPL%20Business%20Processes" target="_blank">オンラインコース（英語）：Building BPL Business Processes (1h 30m)</a>
->- <a href="https://learning.intersystems.com/course/view.php?name=Building%20Custom%20Business%20Services" target="_blank">オンラインコース（英語）：Building Custom Business Services (1h 30m)</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Building%20BPL%20Business%20Processes-JA" target="_blank">🎓 BPL ビジネス・プロセスの構築</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Building%20Custom%20Business%20Services-JA" target="_blank">🎓 カスタム・ビジネス・サービスの構築</a>
 {: .block-tip}

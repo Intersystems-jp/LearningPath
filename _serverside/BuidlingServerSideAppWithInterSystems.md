@@ -21,16 +21,18 @@ InterSystems 製品の組み込み言語である InterSystems ObjectScript を�
 - IRIS SQLの基本操作
 - 簡単なアプリケーションテーマに合わせたクラス定義、メソッド、データの作成
 
-[1. <img src="./assets/icons/ServerSideApp1.png" width="40%"/>](#1-)
+日本語のオンラインラーニング：<a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Server%20Side-JA" target="_blank">🧭 InterSystems でサーバーサイド アプリケーションを構築する</a>
 
-[2. <img src="./assets/icons/ServerSideApp2.png" width="40%"/>](#2-)
+[1. このパスの内容](#sec-1)
 
-[3. <img src="./assets/icons/ServerSideApp3.png" width="40%"/>](#3-)
+[2. オブジェクトの作成とSQLの利用](#sec-2)
 
-[4. <img src="./assets/icons/ServerSideApp4.png" width="40%"/>](#4-)
+[3. アプリケーションの作成練習](#sec-3)
+
+[4. 確認](#sec-4)
 
 ---
-## 1. <img src="./assets/icons/ServerSideApp1.png" width="70%"/>
+## 1. このパスの内容 {#sec-1}
 
 最初に、InterSystems IRIS® data platform のアーキテクチャとクラスの基本を学び ObjectScript の学習を開始します。
 
@@ -50,15 +52,15 @@ InterSystems 製品の組み込み言語である InterSystems ObjectScript を�
 
 > **英語ビデオやオンラインコースもあります**
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Architecture%20Overview" target="_blank">ビデオ（英語）InterSystems Architecture Overview</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Architecture%20Overview-JA" target="_blank">🎬 InterSystems のアーキテクチャ概要</a>
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Class" target="_blank">[オンラインコース（英語）：Creating an InterSystems Class Definition in VS Code</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Class-JA" target="_blank">🎓 VS Code で InterSystems のクラス定義を作成する</a>
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=Cach%C3%A9%20ObjectScript%20Basics" target="_blank">[オンラインコース（英語）:InterSystems ObjectScript Basics</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Cach%C3%A9%20ObjectScript%20Basics-JA" target="_blank">🎓 InterSystems ObjectScriptの基礎</a>
 {: .block-tip}
 
 ---
-## 2. <img src="./assets/icons/ServerSideApp2.png" width="70%"/>
+## 2. オブジェクトの作成とSQLの利用 {#sec-2}
 
 続いて、オブジェクトを作成、保存、ロード、および削除するメソッドを使用します。また、ObjectScript で記述したメソッド内で SQL 文を利用する方法も学習します。
 
@@ -76,24 +78,24 @@ InterSystems 製品の組み込み言語である InterSystems ObjectScript を�
 
 > **英語ビデオやオンラインコースもあります**
 >
->- <a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Objects%20Introduction" target="_blank">（オンラインコース：英語）InterSystems IRIS Objects Introduction</a>
->- <a href="https://learning.intersystems.com/course/view.php?name=Cach%C3%A9%20SQL%20Overview" target="_blank">（オンラインコース：英語）InterSystems SQL Overview]</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Objects%20Introduction-JA" target="_blank">🎓 InterSystems IRIS オブジェクト入門</a>
+>- <a href="https://learning.intersystems.com/course/view.php?name=Cach%C3%A9%20SQL%20Overview-JA" target="_blank">🎓 InterSystems SQL 概要</a>
 {: .block-tip}
 
 ---
-## 3. <img src="./assets/icons/ServerSideApp3.png" width="70%"/>
+## 3. アプリケーションの作成練習 {#sec-3}
 
 このパスで学習したことを利用して、小さなデータベースアプリケーションを作成しましょう。
 
-<a href="https://learning.intersystems.com/course/view.php?name=Server-Side%20Application%20Exercise" target="_blank">体験環境付き演習（英語）：Learning Path Exercise: Building a Server-Side Application with InterSystems IRIS</a>
+<a href="https://learning.intersystems.com/course/view.php?name=Server-Side%20Application%20Exercise-JA" target="_blank">🛠️ ラーニングパス演習：InterSystems IRIS を使ったサーバーサイド・アプリケーションの構築</a>
 
 
 
 ---
-## 4. <img src="./assets/icons/ServerSideApp4.png" width="70%"/>
+## 4. 確認 {#sec-4}
 
 上記内容を全て終了したら、次は小テストにチャレンジしましょう。
 
-オンラインラーニング（英語）の <a href="https://learning.intersystems.com/course/view.php?id=2369" target="_blank">Building a Server-Side Application with InterSystems</a> にアクセスし、各セクション右側にあるチェックボックスに全てチェックを付けると、「Take the assesment」のリンクが表示されます。
+オンラインラーニング（英語）の <a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Server%20Side-JA" target="_blank">🧭 InterSystems でサーバーサイド アプリケーションを構築する</a> にアクセスし、各セクション右側にあるチェックボックスに全てチェックを付けると、「Take the assesment」のリンクが表示されます。
 
 小テストに合格すると、デジタルバッジを獲得できます（コミュニティやLinkedInに表示させることができます）。

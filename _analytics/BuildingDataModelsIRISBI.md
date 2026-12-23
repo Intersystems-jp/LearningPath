@@ -14,14 +14,14 @@ InterSystems IRIS® Business Intelligence (BI) は、ビジネス・インテリ
 このパスの自習用教材や講師付きトレーニングを組み合わせてモデルの作成方法を学習できます。
 
 ---
-[1. <img src="./assets/icons/BI-Model1.png" width="40%"/>](#1-)
+[1. 学習内容](#sec-1)
 
-[2. <img src="./assets/icons/BI-Model2.png" width="40%"/>](#2-)
+[2. データモデルの作成](#sec-2)
 
-[3. <img src="./assets/icons/BI-Model3.png" width="40%"/>](#3-)
+[3. 学習内容振り返り](#sec-3)
 
 ---
-## 1. <img src="./assets/icons/BI-Model1.png" width="70%"/>
+## 1. 学習内容 {#sec-1}
 
 キューブの基本を習得し、キューブ用クエリ（MDX）と従来の SQL クエリの違いを理解します。
 
@@ -34,13 +34,13 @@ InterSystems IRIS® Business Intelligence (BI) は、ビジネス・インテリ
 {% include youtube-list.html id="xV9Aa31zxhI" list="PLzSN_5VbNaxCWpesN3ulh_EZ9sGkw09q5" %} 
 <br>
 
-## 2. <img src="./assets/icons/BI-Model2.png" width="70%"/>
+## 2. データモデルの作成 {#sec-2}
 
 基本的な知識はおわかりいただけたと思いますので、講師付きトレーニングを受講して　InterSystems IRIS BI がどのように BI テクノロジーをほぼリアルタイムでアプリケーションに直接活用できるかを深く理解してください。
 
 - <a href="https://www.intersystems.com/jp/intersystems-enbeded-analytics/" target="_blank">InterSystems 組込み分析の使い方</a>
 
-## 3. <img src="./assets/icons/BI-Model3.png" width="70%"/>
+## 3. 学習内容振り返り {#sec-3}
 
 以下ドキュメントを参照しながら、このパスで確認した内容を振り返ってみましょう。
 
@@ -49,7 +49,7 @@ InterSystems IRIS® Business Intelligence (BI) は、ビジネス・インテリ
 {% include youtube-list.html id="VblJyJl2Xho" list="PLzSN_5VbNaxCWpesN3ulh_EZ9sGkw09q5" %}
 <br> 
 
-- <a href="https://learning.intersystems.com/course/view.php?name=irisbiarchitect" target="_blank">ビデオ（英語）：Architect Advanced</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=irisbiarchitect-JA" target="_blank">🎬 InterSystems IRIS Business Intelligence：アーキテクト</a>
 
     ※このページの 2 つ目のビデオをご参照ください。
     

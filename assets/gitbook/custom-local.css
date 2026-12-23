@@ -83,3 +83,45 @@
    max-width: 95%; /* 画像の最大幅を設定します */
    height: auto; /* 画像の縦横比を維持します */
 }
+
+/* === 見出し(テキスト化)の色: 旧見出し画像の青→赤のバナー風。## N. 見出し {#sec-N} に適用 === */
+h2[id^="sec-"] {
+   color: #fff;
+   padding: 0.35em 0.9em;
+   border-radius: 12px;
+   background-color: #333695;
+}
+h2#sec-1 { background-color: #333695; }
+h2#sec-2 { background-color: #22518f; }
+h2#sec-3 { background-color: #155572; }
+h2#sec-4 { background-color: #0d5f6d; }
+h2#sec-5 { background-color: #076868; }
+h2#sec-6 { background-color: #026632; }
+h2#sec-7 { background-color: #5d5f4f; }
+h2#sec-8 { background-color: #8e651c; }
+h2#sec-9 { background-color: #c95200; }
+h2#sec-10 { background-color: #bd3726; }
+h2#sec-11 { background-color: #bc2859; }
+h2[id^="sec-"] a { color: #fff; }
+
+/* === 目次(ページ冒頭の [N. 見出し](#sec-N))にも同じ色の背景 (サイドバーは対象外: .book-body 内のみ) === */
+.book-body a[href^="#sec-"] {
+   display: inline-block;
+   color: #fff !important;
+   padding: 0.3em 0.9em;
+   border-radius: 10px;
+   background-color: #333695;
+   text-decoration: none;
+}
+.book-body a[href^="#sec-"]:hover { opacity: 0.85; }
+.book-body a[href="#sec-1"] { background-color: #333695; }
+.book-body a[href="#sec-2"] { background-color: #22518f; }
+.book-body a[href="#sec-3"] { background-color: #155572; }
+.book-body a[href="#sec-4"] { background-color: #0d5f6d; }
+.book-body a[href="#sec-5"] { background-color: #076868; }
+.book-body a[href="#sec-6"] { background-color: #026632; }
+.book-body a[href="#sec-7"] { background-color: #5d5f4f; }
+.book-body a[href="#sec-8"] { background-color: #8e651c; }
+.book-body a[href="#sec-9"] { background-color: #c95200; }
+.book-body a[href="#sec-10"] { background-color: #bd3726; }
+.book-body a[href="#sec-11"] { background-color: #bc2859; }

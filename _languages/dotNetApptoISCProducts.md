@@ -10,23 +10,25 @@ layout: post
 
 ADO.NET、XEP、Entity Framework、または Native API（Native SDK for .NET） を使用して、.NET アプリケーションを InterSystems IRIS® data platform やその他の InterSystems 製品およびテクノロジに接続する方法をご説明します。
 
----
-[1. <img src="./assets/icons/ServerSideApp1.png" width="40%"/>](#1-)
-
-[2. <img src="./assets/icons/dotNet2.png" width="40%"/>](#2-)
-
-[3. <img src="./assets/icons/dotNet3.png" width="40%"/>](#3-)
-
-[4. <img src="./assets/icons/dotNet4.png" width="40%"/>](#4-)
-
-[5. <img src="./assets/icons/dotNet5.png" width="40%"/>](#5-)
-
-[6. <img src="./assets/icons/dotNet6.png" width="40%"/>](#6-)
-
-[7. <img src="./assets/icons/dotNet7.png" width="40%"/>](#7-)
+日本語のオンラインラーニング：<a href="https://learning.intersystems.com/course/view.php?name=.NET%20Experience-JA" target="_blank">🧭 .NET アプリケーションを InterSystems 製品に接続する</a>
 
 ---
-## 1. <img src="./assets/icons/ServerSideApp1.png" width="70%"/>
+[1. このパスの内容](#sec-1)
+
+[2. ADO.NETを使用したリレーショナルテーブルへアクセスする方法](#sec-2)
+
+[3. 高いスループットのデータインジェスチョンのためのXEP使用方法](#sec-3)
+
+[4. Native API（Native SDK for .NET）でのデータアクセス](#sec-4)
+
+[5. Entity Frameworkを使用してデータベースと.NETオブジェクトとのマッピング](#sec-5)
+
+[6. .NETの接続](#sec-6)
+
+[7. Object Gatewayを使用してInterSystems IRISから.NETのコードを実行する](#sec-7)
+
+---
+## 1. このパスの内容 {#sec-1}
 
 各 API の利点を確認し、.NET アプリケーションを InterSystems 製品に接続するための方法を確認します。
 
@@ -98,11 +100,11 @@ ADO.NET、XEP、Native API、または Entity Framework を使用することで
 </details>
 
 <br>
-- <a href="https://learning.intersystems.com/course/view.php?name=.NET%20Connection%20Strategy" target="_blank">オンラインコース（英語）：Designing a .NET Connection Strategy</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=.NET%20Connection%20Strategy-JA" target="_blank">🎓 .NET 接続戦略の設計</a>
 
 
 ---
-## 2. <img src="./assets/icons/dotNet2.png" width="70%"/>
+## 2. ADO.NETを使用したリレーショナルテーブルへアクセスする方法 {#sec-2}
 
 Visual Studio プロジェクトで InterSystems ADO.NET マネージド・プロバイダを使用して、InterSystems サーバーのデータにリレーショナル・アクセスできます。
 
@@ -111,42 +113,42 @@ Visual Studio プロジェクトで InterSystems ADO.NET マネージド・プ�
 <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=AFL_adonet" target="_blank">InterSystems IRIS デモ ： ADO.NET を使用した接続</a>
 
 ---
-## 3. <img src="./assets/icons/dotNet3.png" width="70%"/>
+## 3. 高いスループットのデータインジェスチョンのためのXEP使用方法 {#sec-3}
 
 XEP を使用して、高性能でリアルタイムのオブジェクトを迅速に格納できます。
 
-- <a href="https://learning.intersystems.com/course/view.php?name=Using%20XEP%20with%20.NET" target="_blank">ビデオ（英語／日本語字幕付き）：Using XEP with .NET</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=Using%20XEP%20with%20.NET-JA" target="_blank">🎬 .NET での XEP の使用</a>
 
 
 - <a href="https://docs.intersystems.com/iris20241/csp/docbookj/DocBook.UI.Page.cls?KEY=BNETXEP_xep" target="_blank">ドキュメント：.NET での XEP Event Persistence の使用法
 
 ---
-## 4. <img src="./assets/icons/dotNet4.png" width="70%"/>
+## 4. Native API（Native SDK for .NET）でのデータアクセス {#sec-4}
 Native API を使用してIRISのグローバル変数にデータを格納したり、InterSystems IRIS のメソッドまたはルーチンを呼び出します。
 
-- <a href="https://learning.intersystems.com/course/view.php?name=Native%20API%20for%20.NET" target="_blank">ビデオ（英語／日本語字幕付き）：Using the Native API for .NET</a>
+- <a href="https://learning.intersystems.com/course/view.php?name=Native%20API%20for%20.NET-JA" target="_blank">🎬 Native SDK for .NET の使用</a>
 
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=BNETNAT_about" target="_blank">ドキュメント：Native SDK for .NET の概要</a>
 
 - <a href="https://jp.community.intersystems.com/node/559276" target="_blank">記事：Native SDK (NativeAPI) for .NET を使用する簡単なサンプルのご紹介</a>
 
 ---
-## 5. <img src="./assets/icons/dotNet5.png" width="70%"/>
+## 5. Entity Frameworkを使用してデータベースと.NETオブジェクトとのマッピング {#sec-5}
 Entity Framework Provider の使用方法を確認し、Code First アプローチと Database First アプローチの使用方法を学びます。
 
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=BNET_eframe" target="_blank">ドキュメント：IRISClient アセンブリの Managed Provider</a>
 
 
 ---
-## 6. <img src="./assets/icons/dotNet6.png" width="70%"/>
+## 6. .NETの接続 {#sec-6}
 
 各接続方法の利点を確認するため、体験環境を使って演習してみましょう。
 
-<a href="https://learning.intersystems.com/course/view.php?id=2522" target="_blank">体験環境付き演習（英語）：Stock Trading with .NET</a>
+<a href="https://learning.intersystems.com/course/view.php?name=.NET%20Financial%20Play-JA" target="_blank">🛠️ .NET での株式取引</a>
 
 
 ---
-## 7. <img src="./assets/icons/dotNet7.png" width="70%"/>
+## 7. Object Gatewayを使用してInterSystems IRISから.NETのコードを実行する {#sec-7}
 
 .NET ゲートウェイを使用して、InterSystems ObjectScript で .NET オブジェクトをどのように操作できるかを確認します。
 

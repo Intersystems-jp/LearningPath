@@ -10,14 +10,14 @@ InterSystems IRIS® data platform 環境で SQL 操作を管理し高度な SQL 
 このパスでは、ベストプラクティスを確認し、クエリの最適化と SQL アプリケーション管理の知識を得ることで、効率的でスケーラブルな SQL アプリケーションを構築できるようになります。
 
 
-[1. <img src="./assets/icons/SQL1.png" width="40%"/>](#1-)
+[1. SQL開発のベストプラクティスの確立](#sec-1)
 
-[2. <img src="./assets/icons/SQL2.png" width="40%"/>](#2-)
+[2. SQLクエリのパフォーマンス向上](#sec-2)
 
-[3. <img src="./assets/icons/SQL3.png" width="40%"/>](#3-)
+[3. SQL操作の管理](#sec-3)
 
 ---
-## 1. <img src="./assets/icons/SQL1.png" width="70%"/>
+## 1. SQL開発のベストプラクティスの確立 {#sec-1}
 
 InterSystems IRIS での SQL 開発の基礎とベストプラクティスを確認します。
 
@@ -99,7 +99,7 @@ InterSystems IRIS では、外部キーの定義時に NOCHECK キーワード�
 </details>
 ---
 
-## 2. <img src="./assets/icons/SQL2.png" width="70%"/>
+## 2. SQLクエリのパフォーマンス向上 {#sec-2}
 
 InterSystems IRIS のパフォーマンスと効率を向上させるために SQL クエリを最適化する方法を学習します。
 
@@ -198,7 +198,7 @@ Tune Table の実行とインデックスの追加は、このクエリの効率
     InterSystems IRIS® data platform で利用可能な SQL 最適化ツールを使用して、パフォーマンスの低い SQL クエリを特定し速度を向上させる方法をご説明しています（<a href="https://learning.intersystems.com/pluginfile.php/22406/mod_resource/content/4/Optimizing%20Your%20SQL%20Queries.pdf" target="_blank">スライドのPDF</a>）。
 
 ---
-## 3. <img src="./assets/icons/SQL3.png" width="70%"/>
+## 3. SQL操作の管理 {#sec-3}
 
 データの整合性とセキュリティを確保しながらSQL 操作を実装、管理する方法をご説明します。
 

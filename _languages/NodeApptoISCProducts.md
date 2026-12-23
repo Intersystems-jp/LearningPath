@@ -9,15 +9,17 @@ layout: post
 -->
 ODBC または InterSystems IRIS® データプラットフォームのNative API を使用して、Node.js アプリケーションを InterSystems® 製品およびテクノロジーに接続できます。
 
-[1. <img src="./assets/icons/1.png" width="40%"/>](#1-)
+日本語のオンラインラーニング：<a href="https://learning.intersystems.com/course/view.php?name=Node.js%20Experience-JA" target="_blank">🧭 Node.js アプリケーションを InterSystems 製品に接続する</a>
 
-[2. <img src="./assets/icons/Java2.png" width="40%"/>](#2-)
+[1. はじめに](#sec-1)
 
-[3. <img src="./assets/icons/Java3.png" width="40%"/>](#3-)
+[2. ODBCを使用した InterSystems IRISへのアクセス](#sec-2)
+
+[3. Native SDKの低遅延機能を利用する](#sec-3)
 
 ---
 
-## 1. <img src="./assets/icons/1.png" width="70%"/>
+## 1. はじめに {#sec-1}
 Node.js の概要と、InterSystems ODBC ドライバ、および Node.js のネイティブ API について紹介します。
 
 - ビデオ（英語／日本語字幕あり）Node.js Overview
@@ -28,13 +30,13 @@ Node.js の概要と、InterSystems ODBC ドライバ、および Node.js のネ
 
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=BJSNAT_intro" target="_blank">ドキュメント：Native SDK for Node.js の概要</a>
 
-## 2. <img src="./assets/icons/Node2.png" width="70%"/>
+## 2. ODBCを使用した InterSystems IRISへのアクセス {#sec-2}
 
 ODBC ドライバを使用して、Node.js アプリケーションから InterSystems IRIS® データベースにアクセスします。
 
 - <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=BNETODBC_support#BNETODBC_support_nodeodbc" target="_blank">ドキュメント：Node.js リレーショナル・アクセスのサポート
 
-## 3. <img src="./assets/icons/Node3.png" width="70%"/>
+## 3. Native SDKの低遅延機能を利用する {#sec-3}
 
 Native API を使用して、Node.js アプリケーションから InterSystems IRIS グローバルにアクセスし、InterSystems ObjectScript クラスのメソッドとルーチンを呼び出します。
 
