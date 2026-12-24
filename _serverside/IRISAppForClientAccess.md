@@ -11,7 +11,7 @@ layout: post
 
 具体的には、REST 経由でアクセスする InterSystems IRIS アプリケーションを外部システムやユーザからデータにアクセスできるようにする方法と、JSON データの入出力方法を簡単に行う方法を学習できます。
 
-前提知識として、Web アプリケーションのバックエンドとして InterSystems IRIS を使用する知識を前提とし、オブジェクトと SQL の使用経験が必要です。必要に応じて、別のラーニングパス：<a href="BuidlingServerSideAppWithInterSystems.html" target="_blank">「InterSystems を使用してサーバーサイドアプリケーションを構築する」</a>をご覧ください。
+前提知識として、Web アプリケーションのバックエンドとして InterSystems IRIS を使用する知識を前提とし、オブジェクトと SQL の使用経験が必要です。必要に応じて、別のラーニングパス「InterSystems を使用してサーバーサイドアプリケーションを構築する」（日本語オンラインラーニング：<a href="https://learning.intersystems.com/course/view.php?name=IRIS%20Server%20Side-JA" target="_blank">🧭 InterSystems でサーバーサイド アプリケーションを構築する</a>）をご覧ください。
 
 上記パス以外には、以下記事を利用した学習方法もあります。
 

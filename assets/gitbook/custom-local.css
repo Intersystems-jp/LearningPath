@@ -125,3 +125,107 @@ h2[id^="sec-"] a { color: #fff; }
 .book-body a[href="#sec-9"] { background-color: #c95200; }
 .book-body a[href="#sec-10"] { background-color: #bd3726; }
 .book-body a[href="#sec-11"] { background-color: #bc2859; }
+
+/* === 表を含むページは本文の幅を広げる（テーマの既定は .page-inner の max-width: 800px） === */
+.page-inner:has(table) {
+   max-width: 1100px;
+}
+/* 画面が狭いときは、表を横にスクロールできるようにする */
+@media (max-width: 1100px) {
+   .markdown-section table {
+      display: block;
+      overflow-x: auto;
+   }
+}
+
+/* === 表のデザイン（外部言語ハブ）。列数で見分ける: 6列＝「使う言語で選ぶ」(B案)、5列＝「目的で選ぶ」(D案) === */
+.markdown-section table {
+   border-collapse: separate;
+   border-spacing: 0;
+}
+.markdown-section table th,
+.markdown-section table td {
+   border: 0;
+   border-bottom: 1px solid #e3e3ee;
+}
+/* B案: 使う言語で選ぶ（見出しを紺に、行は薄い縞） */
+.markdown-section table:has(th:nth-child(6)) th {
+   background-color: #333695;
+   color: #fff;
+}
+.markdown-section table:has(th:nth-child(6)) tr:nth-child(2n) td {
+   background-color: #f1f1fa;
+}
+.markdown-section table:has(th:nth-child(6)) th:first-child { border-top-left-radius: 10px; }
+.markdown-section table:has(th:nth-child(6)) th:last-child { border-top-right-radius: 10px; }
+/* D案: 目的で選ぶ（言語ごとに見出しの色を変える。左の列は薄いグレー） */
+.markdown-section table:not(:has(th:nth-child(6))) th {
+   color: #fff;
+   border-right: 2px solid #fff;
+}
+.markdown-section table:not(:has(th:nth-child(6))) td {
+   border-right: 2px solid #fff;
+}
+.markdown-section table:not(:has(th:nth-child(6))) tr:nth-child(2n) td {
+   background-color: #fff;
+}
+.markdown-section table:not(:has(th:nth-child(6))) th:nth-child(1) { background-color: #5e5e5e; border-top-left-radius: 10px; }
+.markdown-section table:not(:has(th:nth-child(6))) th:nth-child(2) { background-color: #333695; }
+.markdown-section table:not(:has(th:nth-child(6))) th:nth-child(3) { background-color: #155572; }
+.markdown-section table:not(:has(th:nth-child(6))) th:nth-child(4) { background-color: #026632; }
+.markdown-section table:not(:has(th:nth-child(6))) th:nth-child(5) { background-color: #c95200; border-top-right-radius: 10px; }
+.markdown-section table:not(:has(th:nth-child(6))) td:first-child {
+   background-color: #f3f3f3;
+   font-weight: 700;
+}
+
+/* トップページ: 目的別の展開セクション */
+.markdown-section details.sit-section {
+   border: 1px solid #c9d3e6;
+   border-radius: 8px;
+   margin: 10px 0;
+   padding: 0 16px;
+   background-color: #fbfcff;
+}
+.markdown-section details.sit-section[open] {
+   background-color: #ffffff;
+   border-color: #1f3a7a;
+}
+.markdown-section details.sit-section > summary {
+   font-weight: 700;
+   font-size: 1.15em;
+   color: #1f3a7a;
+   padding: 12px 0;
+   cursor: pointer;
+}
+.markdown-section details.sit-section > summary:hover {
+   color: #ff7043;
+}
+.markdown-section details.sit-section[open] > summary {
+   border-bottom: 1px solid #dfe5f1;
+   margin-bottom: 10px;
+}
+
+/* トップページ: アイコンの凡例 */
+.markdown-section .icon-legend {
+   margin: 12px 0 16px;
+   padding: 8px 12px;
+   background-color: #f6f8fc;
+   border: 1px solid #d5dbe8;
+   border-radius: 8px;
+   line-height: 2.1;
+}
+.markdown-section .icon-legend strong {
+   margin-right: 10px;
+   color: #1f3a7a;
+}
+.markdown-section .icon-legend span {
+   display: inline-block;
+   margin: 0 6px 0 0;
+   padding: 0 10px;
+   background-color: #ffffff;
+   border: 1px solid #c9d3e6;
+   border-radius: 14px;
+   font-size: 0.95em;
+   white-space: nowrap;
+}
