@@ -128,9 +128,8 @@ InterSystems IRIS のパフォーマンスと効率を向上させるために S
 
 </div>
 
-- 🎬 <a href="https://learning.intersystems.com/course/view.php?name=FixingSlowQueries-JA">遅い SQL クエリの特定と修正</a>
+- 🎬 <a href="https://learning.intersystems.com/course/view.php?name=FixingSlowQueries-JA" target="_blank">遅い SQL クエリの特定と修正</a>
 
-<!--
     <details class="transcript2">
     <summary> ▶日本語字幕 </summary>
     <div class="content">
@@ -201,7 +200,6 @@ InterSystems IRIS のパフォーマンスと効率を向上させるために S
     どのような変更を行うかが決まったら、適切な手順で稼働停止を最小限に抑えながら実稼働システム上でその変更を推進することができます。
     </div>
     </details>
--->
 
 - 🛠️ <a href="https://learning.intersystems.com/course/view.php?name=OptimizingSQL-JA" target="_blank">InterSystems IRIS における SQL クエリの最適化</a>
 
@@ -285,7 +283,7 @@ InterSystems IRIS のパフォーマンスと効率を向上させるために S
 
 - 📖 <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=RSQL_settransaction#RSQL_settransaction_isolation" target="_blank">（オプション）ISOLATION LEVEL</a>
 
-- 📖 <a href="https://docs.intersystems.com/irislatestj/csp/docbook/Doc.View.cls?KEY=GAPPS_lockbasics">（オプション）ロックと並行処理の制御</a>
+- 📖 <a href="https://docs.intersystems.com/irislatestj/csp/docbook/Doc.View.cls?KEY=GAPPS_lockbasics" target="_blank">（オプション）ロックと並行処理の制御</a>
 
 ---
 ## 4. 次のステップ {#sec-4}

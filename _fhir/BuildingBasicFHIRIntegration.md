@@ -86,7 +86,7 @@ https://learning.intersystems.com/course/view.php?id=1959)-->
 > <span class="lang-tag lang-en">英語</span>
 >
 >- 🎬 （英語）<a href="https://learning.intersystems.com/course/view.php?id=1077" target="_blank">What is FHIR？</a>
->- 🎬 （英語）<a href="https://learning.intersystems.com/course/view.php?name=InteropFHIR" blank="_blank">Improving Interoperability with FHIR</a>
+>- 🎬 （英語）<a href="https://learning.intersystems.com/course/view.php?name=InteropFHIR" target="_blank">Improving Interoperability with FHIR</a>
 >
 >   HL7® FHIR®標準の概要を学び、その作成理由や、相互運用性の高いこの医療データ標準を構成する主要な要素を確認できます。
 {: .block-tip}
