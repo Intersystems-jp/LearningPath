@@ -24,10 +24,6 @@ collections:
     output: true
     label: Interoperability
     permalink: /:collection/:path/
-  languages:
-    output: true
-    label: languages
-    permalink: /:collection/:path/
   fhir:
     output: true
     label: FHIR
@@ -53,7 +49,6 @@ collections:
 ordered_collections:
   - posts
   - serverside
-  - languages
   - interop
   - fhir
   - genai

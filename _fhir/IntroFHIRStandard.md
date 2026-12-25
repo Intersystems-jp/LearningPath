@@ -8,30 +8,32 @@ layout: post
 > オリジナルページ：[Introduction to the FHIR Standard](https://learning.intersystems.com/course/view.php?id=2401)
 -->
 
-HL7® FHIR® を世界をリードするヘルスケアデータ標準にしている多くの特徴と機能について学びます。
+HL7® FHIR® を世界をリードするヘルスケアデータ標準にしている、多くの特徴と機能について学びます。
 
-このラーニング・パスでは、FHIR 標準がどのように機能し、最新のヘルスケアアプリケーションでどのように使用されるかをビデオを利用して学習します。
+このラーニングパスでは、FHIR 標準がどのように機能するか、また最新のヘルスケアアプリケーションでどのように使われているかを確認します。
 
-最後に、FHIR データモデルの実習を行った後 FHIRについてよくある質問についてもお答えします。
+最後に、FHIR データモデルを使った演習を行い、FHIR データ標準についてよくある質問への回答も確認します。
 
+このラーニングパスは、英語のオンラインラーニングが中心です。一部日本語のビデオ・記事で補える情報も併記しています。
 
-[1. <img src="./assets/icons/FHIR/Intro1.png" width="40%"/>](#1-)
-
-[2. <img src="./assets/icons/FHIR/Intro2.png" width="40%"/>](#2-)
-
-[3. <img src="./assets/icons/FHIR/Intro3.png" width="40%"/>](#3-)
-
-[4. <img src="./assets/icons/FHIR/Intro4.png" width="40%"/>](#4-)
-
-[5. <img src="./assets/icons/FHIR/Intro5.png" width="40%"/>](#5-)
+<a href="https://learning.intersystems.com/course/view.php?id=2401" target="_blank">🧭 Introduction to the FHIR Standard（英語のラーニングパス）</a>
 
 ---
 
-## 1. <img src="./assets/icons/FHIR/Intro1.png" width="70%"/>
+[1. FHIRのコンセプトを理解する](#sec-1)
+[2. FHIRの仕様を探る](#sec-2)
+[3. FHIRリソースの構造を理解する](#sec-3)
+[4. FHIRデータモデルを構築する](#sec-4)
+[5. FHIRを実践的に理解する](#sec-5)
+[6. 次のステップ](#sec-6)
 
-FHIRデータ標準を利用することで相互運用性をどのように向上させることができるか、ビデオを利用してを学習します。
+---
 
-- HL7 FHIR とは？
+## 1. FHIRのコンセプトを理解する {#sec-1}
+
+FHIRデータ標準を利用することで相互運用性をどのように向上させることができるか、ビデオを利用して学習します。
+
+- 🎬 （英語、日本語字幕あり）HL7 FHIR とは？
 
     {% include youtube.html id="AkqNuxVBQKY" %}
 
@@ -60,7 +62,7 @@ FHIR 仕様には Profile も含まれておりこれは手技のような特定
 <br>
 プロファイルの重要性を理解するために、EHR システムからの患者の病歴報告書を印刷し個々のデータ要素に切り分けることを考えてみましょう。情報の1つに 「Diabetes Type 2 」と書かれているものがあるとします。
 <br>
-このフレーズが何であるかはわかりますが、文脈までは分かりません。糖尿病は、患者が持っている病態かもしれないし、以前持っていた病態かもしれないし、家族歴からすると母親が持っていた病態かもしれません。FHIR プロファイルは、データ要素とリソースとの関係を定義することによってコンテキストを提供します。これらのプロファイルにおける用語バインディングは、FHIR プロファイルに必要なすべてのコードと値セットを含む FHIR 用語サーバを使用できます。特定の要素に使用されるコードは値セットを構成されます。プロファイルを使用するすべてのアプリケーション、システム、および操作はサーバーにアクセスすることができ、システム間のリソース内で同じデータ要素を参照するために同じコードが使用されることが保証されます。
+このフレーズが何であるかはわかりますが、文脈までは分かりません。糖尿病は、患者が持っている病態かもしれないし、以前持っていた病態かもしれないし、家族歴からすると母親が持っていた病態かもしれません。FHIR プロファイルは、データ要素とリソースとの関係を定義することによってコンテキストを提供します。これらのプロファイルにおける用語バインディングは、FHIR プロファイルに必要なすべてのコードと値セットを含む FHIR 用語サーバーを使用できます。特定の要素に使用されるコードは値セットを構成されます。プロファイルを使用するすべてのアプリケーション、システム、および操作はサーバーにアクセスすることができ、システム間のリソース内で同じデータ要素を参照するために同じコードが使用されることが保証されます。
 <br>
 FHIR 標準には 80% のシステムで使用されているデータ要素が含まれていますが、標準にはまだ含まれていない特定のユースケースのデータ要素を表すために、プロファイルの一部としてFHIR Extension を作成する方法も定義されています。
 <br>
@@ -78,113 +80,131 @@ FHIR 規格の詳細については、InterSystems のラーニングサイト�
 </details>
 <br>
 
-- 日本語字幕付きビデオ「FHIR - 未来のために設計された医療データスタンダード "FHIR A Healthcare Data Standard Designed for the Future"
+- 🎬 （英語、日本語字幕あり）FHIR - 未来のために設計された医療データスタンダード（FHIR A Healthcare Data Standard Designed for the Future）
 
-    {% include youtube.html id="gNjlaARboYk" %} 
+    {% include youtube.html id="gNjlaARboYk" %}
 
 ---
 
-## 2. <img src="./assets/icons/FHIR/Intro2.png" width="70%"/>
+## 2. FHIRの仕様を探る {#sec-2}
 
-HL7® FHIR® ヘルスケアデータ標準の概要とウェブサイトのナビゲート方法を学習します。
+FHIR仕様がデータの保存と共有方法をどのように定義しているかを確認し、このデータ標準の全体的な目標を理解しましょう
 
-また、FHIR の目標、データの保存と共有方法の基本、仕様内のさまざまな FHIR リソース間の関係について学習します。
+<div class="ja-content" markdown="1">
 
-- FHIR とは何か、現在、そして今後
+<span class="lang-tag lang-ja">日本語</span>
 
-    このビデオは、国際モダンホスピタルショウ2022 インタ―システムズブースのミニシアターで開催された　一般社団法人 日本IHE協会　理事　接続検証委員長　塩川 康成 様　によるご講演ビデオです。
+- 🎬 FHIR とは何か、現在、そして今後
 
-   >国際モダンホスピタルショウ　インタ―システムズブースのミニシアターでのご講演内容全般については、<a href="https://www.youtube.com/@InterSystemsJapan/playlists" target="_blank">InterSystems Japan YouTubeチャンネル</a> にて公開しております。
+    このビデオは、国際モダンホスピタルショウ2022 インターシステムズブースのミニシアターで開催された 一般社団法人 日本IHE協会 理事 接続検証委員長 塩川 康成 様 によるご講演ビデオです。
+
+    > 国際モダンホスピタルショウ インターシステムズブースのミニシアターでのご講演内容全般については、<a href="https://www.youtube.com/@InterSystemsJapan/playlists" target="_blank">InterSystems Japan YouTubeチャンネル</a> にて公開しております。
 
     {% include youtube-list.html id="_Qgv9WqrN6k" list="PLgFt3CvX3OePAiRdrL8GmMzKNiCG_BJqP" %}
 
-<br>
+</div>
 
-> **以下のビデオもあります**
->- <a href="https://www.youtube.com/watch?v=OAS2mp-6TXY&list=PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF&index=3" target="_blank">ビデオ（英語）：What Is the HL7 FHIR Specification?</a>
+> <span class="lang-tag lang-en">英語</span>
 >
->- <a href="https://www.youtube.com/watch?v=-dcaWj1gZSo&list=PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF&index=4" target="_blank">ビデオ（英語）：Organizing HL7 FHIR Resources</a>
+>- 🎬 （英語）<a href="https://www.youtube.com/watch?v=OAS2mp-6TXY&list=PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF&index=3" target="_blank">What Is the HL7 FHIR Specification?</a>
+>
+>   HL7® FHIR®医療データ標準の概要と、仕様書ウェブサイトの操作方法をご覧ください。この標準の目的、データの保存と共有方法の基本、仕様書内のさまざまなデータモジュール間の関係について学びましょう。
+>
+>- 🎬 （英語）<a href="https://www.youtube.com/watch?v=-dcaWj1gZSo&list=PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF&index=4" target="_blank">Organizing HL7 FHIR Resources</a>
+>
+>   HL7® FHIR®リソースを整理して接続することで、完全な患者記録を作成する方法、および外部ソースや他のFHIRリソースからの情報をグループ化して、関連情報を簡単に見つけて共有する方法をご覧ください。
 {: .block-tip}
 
 ---
-## 3. <img src="./assets/icons/FHIR/Intro3.png" width="70%"/>
+
+## 3. FHIRリソースの構造を理解する {#sec-3}
 個々の FHIR リソースの構造、データ表現の一貫性を可能にするデータ型と用語バインディングについて、FHIR 標準仕様のウェブサイトを使用しながら確認します。
 
-- ビデオ（英語）：Understanding the Structure of HL7 FHIR Resources
+- 🎬 （英語）Understanding the Structure of HL7 FHIR Resources
 
     HL7® FHIR® リソースの構造を紹介します。
-    
+
     <a href="https://hl7.org/fhir/R4/" target="_blank">FHIR ウェブサイト</a> のリソースのツリー表示の見方と読み方を確認し、リソースに含まれる様々なデータ要素を理解します。
-    
+
     また、リソースを XML、JSON、または Turtle で表示する方法や、FHIR リソースの UML (Universal Modeling Language) ダイアグラムの場所についても説明します。
 
     {% include youtube-list.html id="BmgAhxWQtZw" list="PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF" %}
-<br>
 
-- ビデオ（英語）：Identifying Structured and Coded Data in HL7 FHIR Resources
+- 🎬 （英語）Identifying Structured and Coded Data in HL7 FHIR Resources
 
     HL7® FHIR® で使用され、データセットの表現に一貫性を持たせる、構造化データとコード化データの識別方法を学習できます。
-    
+
     FHIR で使用されるデータ型と、用語バインディングが要素定義をデータ型と値セットにどのように結びつけるかを確認できます。
-    
+
     また、FHIRリソースの一部として定義されたコードや LOINC や SNOMED のような外部の用語体系から引き出されたコードの例をご覧ください。
 
     {% include youtube-list.html id="D8QafQ6-yZw" list="PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF" %}
-<br>
 
 ---
-## 4. <img src="./assets/icons/FHIR/Intro4.png" width="70%"/>
+
+## 4. FHIRデータモデルを構築する {#sec-4}
 
 FHIRプロファイルと実装ガイド、FHIR shorthand を詳しく確認し、FHIR データアーキテクチャを理解します。
 
--  FHIR プロファイルについて
+<div class="ja-content" markdown="1">
+
+<span class="lang-tag lang-ja">日本語</span>
+
+- FHIR プロファイルについて
 
     {% include youtube-list.html id="B-B6ge_0nHg" list="PLzSN_5VbNaxBu4kMgZrK5iGi-GIGNxvpu&index=8" %}
 
-<br>
+</div>
 
-> **以下のビデオもあります**
->- <a href="https://youtu.be/YHVlghfGsq4?list=PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF" target="_blank">ビデオ（英語）:Understanding HL7 FHIR Profiles</a>
+> <span class="lang-tag lang-en">英語</span>
+>
+>- 🎬 （英語）<a href="https://youtu.be/YHVlghfGsq4?list=PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF" target="_blank">Understanding HL7 FHIR Profiles</a>
 {: .block-tip}
 
-- FHIR 実装ガイドについて（英語ビデオ）
+- 🎬 （英語）FHIR 実装ガイドについて
 
     {% include youtube-list.html id="AfoXYVgzE9U" list="PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF" %}
 
+<div class="ja-content" markdown="1">
+
+<span class="lang-tag lang-ja">日本語</span>
+
 - FHIR Shorthandについて
 
-    HL7® FHIR® Shorthand を使用して FHIR 実装ガイドをより効率的に作成する方法を学習します。 
-    
+    HL7® FHIR® Shorthand を使用して FHIR 実装ガイドをより効率的に作成する方法を学習します。
+
     FHIR Shorthand は、プロファイル、エクステンション、およびその他の FHIR アーティファクトを定義するための、ドメイン固有の人間が読める言語です。
 
-    - 記事：<a href="https://jp.community.intersystems.com/node/493351" target="_blank">SUSHIを使ってFHIRプロファイルを作成しようパート1</a>
+    - 📝 <a href="https://jp.community.intersystems.com/node/493351" target="_blank">SUSHIを使ってFHIRプロファイルを作成しようパート1</a>
 
-    - 記事：<a href="https://jp.community.intersystems.com/node/506271" target="_blank">SUSHIを使ってFHIRプロファイルを作成しようパート2</a>
+    - 📝 <a href="https://jp.community.intersystems.com/node/506271" target="_blank">SUSHIを使ってFHIRプロファイルを作成しようパート2</a>
 
+</div>
 
-> **以下のビデオもあります**
->- <a href="https://www.youtube.com/watch?v=_vakrZk482k&list=PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF&index=9" target="_blank">ビデオ（英語）：Using HL7 FHIR Shorthand</a>
+> <span class="lang-tag lang-en">英語</span>
+>
+>- 🎬 （英語）<a href="https://www.youtube.com/watch?v=_vakrZk482k&list=PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF&index=9" target="_blank">Using HL7 FHIR Shorthand</a>
+>
+>- 🛠️ （英語）<a href="https://learning.intersystems.com/course/view.php?id=2525" target="_blank">Building a FHIR Data Architecture</a>
+>
+>    HL7® FHIR® アーキテクチャとその基礎となるデータモデルの基礎を学びます。
+>
+>    この演習では、InterSystems がサポートする Graph Builder 2 (GB2) アプリを使用して、FHIR を使用した開発の基礎となる FHIR データアーキテクチャの構築を開始します。
 {: .block-tip}
-<br>
-
-- <a href="https://learning.intersystems.com/course/view.php?id=2525" target="_blank">演習環境付き演習（英語）のオンラインコース：Building a FHIR Data Architecture</a>
-
-    HL7® FHIR® アーキテクチャとその基礎となるデータモデルの基礎を学びます。
-    
-    この演習では、InterSystems がサポートする Graph Builder 2 (GB2) アプリを使用して、FHIR を使用した開発の基礎となる FHIR データアーキテクチャの構築を開始します。
 
 ---
 
-## 5. <img src="./assets/icons/FHIR/Intro5.png" width="70%"/>
+## 5. FHIRを実践的に理解する {#sec-5}
 医療システム間のセマンティック相互運用性について学び、FHIR分野で最もよくある質問を確認します。
 
-- （ビデオ：英語）<a href="https://learning.intersystems.com/course/view.php?id=2203" target="_blank">Achieving True Interoperability in Healthcare Systems</a> 
-    
-    セマンティック相互運用性の概念と、医療データ交換におけるその役割についてご紹介します。
-    
-    セマンティック相互運用性は、医療データが確実に伝送されるだけでなく、容易に理解されることを保証するために、システムマッピングを超えるものです。HL7® FHIR® データ標準がこの課題にどのように対応できるかを紹介します。
+- 🎬 （英語、日本語字幕あり）<a href="https://learning.intersystems.com/course/view.php?id=2203" target="_blank">Achieving True Interoperability in Healthcare Systems</a>
 
-    {% include youtube-list.html id="us6W4ppN9SA" list="PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF&index=11" %} 
+    セマンティック相互運用性の概念と、医療データ交換におけるその役割についてご紹介します。
+
+    セマンティック相互運用性は、医療データを確実に伝送するだけでなく、容易に理解できるようにすることを目指すもので、単なるシステム間のマッピングにとどまりません。HL7® FHIR® データ標準がこの課題にどのように対応できるかを紹介します。
+
+    {% include youtube-list.html id="us6W4ppN9SA" list="PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF&index=11" %}
+
 <details class="transcript2">
 <summary> ▶日本語字幕 </summary>
 <div class="content">
@@ -196,9 +216,9 @@ InterSystems の複数のテクノロジーを含むソフトウェア製品は�
 <br>
 システムと施設を接続するという課題をより詳しく見ていく中で、構文的相互運用性と意味的相互運用性という 2 つのタイプの相互運用性を区別することにします。
 <br>
-構文的相互運用性--メッセージの構造は定義されているが、その意味は定義されていない-- は、システムが異なるフォーマットでデータを送受信することを可能します。
+構文的相互運用性--メッセージの構造は定義されているが、その意味は定義されていない-- は、システムが異なるフォーマットでデータを送受信することを可能にします。
 <br>
-これがなければ、システムは効果的に通信することができせん。例えば、システム A は患者情報を HL7 V2 メッセージとして送受信し、システム B の患者向けアプリケーションは JSON フォーマットで表現されたデータを持つ FHIR リポジトリを使用しています。現状では、システム A は FHIR リポジトリにデータを提供できないため、システム B のアプリケーションはそのシステムの患者データを利用できません。
+これがなければ、システムは効果的に通信することができません。例えば、システム A は患者情報を HL7 V2 メッセージとして送受信し、システム B の患者向けアプリケーションは JSON フォーマットで表現されたデータを持つ FHIR リポジトリを使用しています。現状では、システム A は FHIR リポジトリにデータを提供できないため、システム B のアプリケーションはそのシステムの患者データを利用できません。
 <br>
 この問題に対する試行錯誤の末の解決策は、あるフォーマットから別のフォーマットへ、例えば HL7 V2 フォーマットから FHIR フォーマットへデータ変換によってデータを変換する仲介システムを持つことです。
 <br>
@@ -235,11 +255,16 @@ FHIR 標準の最も価値ある側面のひとつは、FHIR プロファイル�
 そして、医療ネットワークがそれぞれのシステムで使用する FHIR プロファイルに合意できれば、意味的相互運用性の実現に一歩近づくことになるでしょう。
 </div>
 </details>
-<br>
 
-- （ビデオ：英語）FHIR FAQs
+- 🎬 （英語）FHIR FAQs
 
     InterSystems のSenior Clinical Interoperability Advisor である Russ Leftwich が HL7® FHIR® に関してよくある質問に回答します。
 
-    {% include youtube-list.html id="tH2sWhVa8MU" list="PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF&index=10" %} 
+    {% include youtube-list.html id="tH2sWhVa8MU" list="PLp4xNHWZ7IQkqH6bHsYVFkh1tX0P1_2VF&index=10" %}
 
+---
+
+## 6. 次のステップ {#sec-6}
+
+- 🧭 <a href="https://learning.intersystems.com/course/view.php?name=FHIRI4HLP" target="_blank">Building Basic FHIR Integrations with InterSystems</a>
+- 📖 <a href="https://docs.intersystems.com/irisforhealthlatestj/csp/docbook/DocBook.UI.Page.cls?KEY=HXFHIR_data" target="_blank">FHIRデータの操作方法</a> について確認しましょう。
