@@ -266,7 +266,7 @@ $LISTBUILD() 関数を使用して、名前のリストを格納する変数 fri
 
 以下ドキュメントもご参照ください。
 - 📖 <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=GCOS_types" target="_blank">データ型とデータ値</a>
-- 📖 <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=GCOS_operators#GCOS_operators_str2num_numstrings" target="_blank">数値文字列</a>
+- 📖 <a href="https://docs.intersystems.com/irislatestj/csp/docbook/DocBook.UI.Page.cls?KEY=GCOS_numbers#GCOS_numbers_from_strings" target="_blank">数値文字列</a>
 
 - 🎬 （英語、日本語字幕あり）Using Variables in ObjectScript
 
