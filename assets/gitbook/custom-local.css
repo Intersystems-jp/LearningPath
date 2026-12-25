@@ -91,17 +91,18 @@ h2[id^="sec-"] {
    border-radius: 12px;
    background-color: #333695;
 }
-h2#sec-1 { background-color: #333695; }
-h2#sec-2 { background-color: #22518f; }
-h2#sec-3 { background-color: #155572; }
-h2#sec-4 { background-color: #0d5f6d; }
-h2#sec-5 { background-color: #076868; }
-h2#sec-6 { background-color: #026632; }
-h2#sec-7 { background-color: #5d5f4f; }
-h2#sec-8 { background-color: #8e651c; }
-h2#sec-9 { background-color: #c95200; }
-h2#sec-10 { background-color: #bd3726; }
-h2#sec-11 { background-color: #bc2859; }
+h2#sec-1 { background-color: #3a3598; }
+h2#sec-2 { background-color: #2c3f93; }
+h2#sec-3 { background-color: #234f8f; }
+h2#sec-4 { background-color: #1b5b78; }
+h2#sec-5 { background-color: #0f6571; }
+h2#sec-6 { background-color: #086a66; }
+h2#sec-7 { background-color: #086a50; }
+h2#sec-8 { background-color: #076a32; }
+h2#sec-9 { background-color: #206f2b; }
+h2#sec-10 { background-color: #306f20; }
+h2#sec-11 { background-color: #4a6f20; }
+h2#sec-12 { background-color: #646f20; }
 h2[id^="sec-"] a { color: #fff; }
 
 /* === 目次(ページ冒頭の [N. 見出し](#sec-N))にも同じ色の背景 (サイドバーは対象外: .book-body 内のみ) === */
@@ -110,21 +111,26 @@ h2[id^="sec-"] a { color: #fff; }
    color: #fff !important;
    padding: 0.3em 0.9em;
    border-radius: 10px;
-   background-color: #333695;
+   background-color: #3a3598;
    text-decoration: none;
 }
 .book-body a[href^="#sec-"]:hover { opacity: 0.85; }
-.book-body a[href="#sec-1"] { background-color: #333695; }
-.book-body a[href="#sec-2"] { background-color: #22518f; }
-.book-body a[href="#sec-3"] { background-color: #155572; }
-.book-body a[href="#sec-4"] { background-color: #0d5f6d; }
-.book-body a[href="#sec-5"] { background-color: #076868; }
-.book-body a[href="#sec-6"] { background-color: #026632; }
-.book-body a[href="#sec-7"] { background-color: #5d5f4f; }
-.book-body a[href="#sec-8"] { background-color: #8e651c; }
-.book-body a[href="#sec-9"] { background-color: #c95200; }
-.book-body a[href="#sec-10"] { background-color: #bd3726; }
-.book-body a[href="#sec-11"] { background-color: #bc2859; }
+/* toc-gap: 目次チップの間に余白 */
+.book-body p > a[href^="#sec-"] {
+   margin: 0.3em 0.4em 0.3em 0;
+}
+.book-body a[href="#sec-1"] { background-color: #3a3598; }
+.book-body a[href="#sec-2"] { background-color: #2c3f93; }
+.book-body a[href="#sec-3"] { background-color: #234f8f; }
+.book-body a[href="#sec-4"] { background-color: #1b5b78; }
+.book-body a[href="#sec-5"] { background-color: #0f6571; }
+.book-body a[href="#sec-6"] { background-color: #086a66; }
+.book-body a[href="#sec-7"] { background-color: #086a50; }
+.book-body a[href="#sec-8"] { background-color: #076a32; }
+.book-body a[href="#sec-9"] { background-color: #206f2b; }
+.book-body a[href="#sec-10"] { background-color: #306f20; }
+.book-body a[href="#sec-11"] { background-color: #4a6f20; }
+.book-body a[href="#sec-12"] { background-color: #646f20; }
 
 /* === 表を含むページは本文の幅を広げる（テーマの既定は .page-inner の max-width: 800px） === */
 .page-inner:has(table) {
@@ -228,4 +234,28 @@ h2[id^="sec-"] a { color: #fff; }
    border-radius: 14px;
    font-size: 0.95em;
    white-space: nowrap;
+}
+
+/* 日本語・英語コンテンツの見出し（タグ） */
+.markdown-section .ja-content {
+   margin: 14px 0;
+}
+.markdown-section .ja-content > p:first-child,
+.markdown-section blockquote > p:first-child:has(> .lang-tag) {
+   margin: 0 0 8px;
+}
+.markdown-section .lang-tag {
+   display: inline-block;
+   padding: 1px 12px;
+   border-radius: 12px;
+   font-size: 0.85em;
+   font-weight: 700;
+}
+.markdown-section .lang-ja {
+   background-color: #dbe7fb;
+   color: #1f3a7a;
+}
+.markdown-section .lang-en {
+   background-color: #e6e6e6;
+   color: #444444;
 }

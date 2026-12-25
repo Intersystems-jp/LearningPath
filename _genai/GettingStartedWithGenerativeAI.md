@@ -13,32 +13,32 @@ layout: post
 
 そして、生成 AI の結果を補強するためにあなた自身のデータをどのように使用できるかを確認します。
 
-※　現在このページのコンテンツは全て英語です
+このラーニングパスは、英語のオンラインラーニングが中心です。一部日本語のビデオ・記事で補える情報も併記しています。
+
+<a href="https://learning.intersystems.com/course/view.php?id=2460" target="_blank">🧭 Getting Started with Generative AI（英語のラーニングパス）</a>
 
 ---
 
 [1. 生成 AI を知ろう](#sec-1)
-
 [2. 生成 AI との対話](#sec-2)
-
 [3. AI の責任ある利用について学ぶ](#sec-3)
-
 [4. 生成 AI をシステムに統合する](#sec-4)
-
 [5. 学習内容の確認](#sec-5)
+[6. 次のステップ](#sec-6)
 
 ---
 ## 1. 生成 AI を知ろう {#sec-1}
 
 生成 AI の基本を理解し、他の人工知能との違いを確認します。また、この技術の起源、用途、進化について学習します。
 
-- ビデオ：What Is Generative AI?
+- 🎬 （英語、日本語字幕あり）What Is Generative AI?
 
-    人工知能の一つの形態である生成 AI は、膨大なデータセットから学習することで新しいオリジナルコンテンツを作成するユニークな機能を備えています。
+    人工知能の一つの形態である生成 AI は、膨大なデータセットから学習することで独自の新しいコンテンツを生み出す能力を持つ人工知能の一種です。
 
-    生成 AI の主な差別化要因、各業界における実用的なアプリケーション、倫理的および安全性に関する考慮事項、そして大規模な言語モデルが今日の生成 AI アプリケーションをどのように駆動しているかを説明します。
+    その主な特徴、様々な業界における実用的な応用例、倫理的・安全上の考慮事項、そして大規模言語モデルが今日の生成型AIアプリケーションをどのように支えているのかを探ります。 
 
     {% include youtube-list.html id="zMfiV0RhrCA" list="PLp4xNHWZ7IQkiouQzlnAPb_4YnBV6QFgt&index=1" %}
+
 <details class="transcript2">
 <summary> ▶日本語字幕</summary>
 <div class="content">
@@ -101,15 +101,17 @@ AI が生成するコンテンツの安全性と完全性を確保し、デー�
 しかし、これらのテクノロジーを競争相手としてではなく、私たちの優秀なアシスタントとして捉えることで私たちは人間の可能性と機械の力を融合させ、さらなる高みに到達することができるでしょう。
 </div>
 </details>
+
 <br>
 
-- ビデオ：Different types of AI
+- 🎬 （英語、日本語字幕あり）Different types of AI
 
     さまざまなタイプの人工知能（AI）、その共通点、そして差別化の方法をご紹介します。
 
     {% include youtube-list.html id="QUncJdqwB8c" list="PLp4xNHWZ7IQkiouQzlnAPb_4YnBV6QFgt&index=2" %}
+
 <details class="transcript2">
-<summary> ▶日本語字幕（1分30分以降の字幕） </summary>
+<summary> ▶日本語字幕（1分30秒以降の字幕） </summary>
 <div class="content">
 用語の定義と簡単なベン図をお見せしましょう。
 <br>
@@ -195,7 +197,7 @@ Dall-e は OpenAI の他のモデルで、「クリムト風のキリンのカ�
 <br>
 すると、その特定のスタイルでキリンの絵が描かれます。
 <br>
-これがイメージの生成なんだ。
+これがイメージの生成です。
 <br>
 音楽を生成するモデルもあるし、言語を生成するモデルもあります。
 <br>
@@ -214,19 +216,22 @@ GPT3.5 は昨年 11 月下旬に登場し大流行しました。
 </details>
 
 <br>
-- ビデオ：Weighing the Benefits and Risks of Generative AI
+
+- 🎬 （英語）Weighing the Benefits and Risks of Generative AI
 
     このビデオでは、生成 AI を使用するメリットとリスク、そしてリスクを軽減するための戦略について学習します。
-    
-    このビデオでは、ヘルスケアソリューション担当副社長のDon Woodlock氏、ソリューションパートナーセールスエンジニアリング担当マネージャーのNicholai Mitchko氏、機械学習担当プロダクトマネージャーのThomas Dyar氏、そして臨床安全スペシャリストのHelen Taylor氏による見解をご覧いただけます。
+
+    このビデオでは、InterSystems 社長（録画当時はヘルスケアソリューション担当副社長）のDon Woodlock氏、ソリューションパートナーセールスエンジニアリング担当マネージャーのNicholai Mitchko氏、機械学習担当プロダクトマネージャーのThomas Dyar氏、そして臨床安全スペシャリストのHelen Taylor氏による見解をご覧いただけます。
 
     {% include youtube-list.html id="VaUS5M0S0hY" list="PLp4xNHWZ7IQkiouQzlnAPb_4YnBV6QFgt&index=3" %}
 <br>
-- ビデオ：Generative AI in Use
 
-    生成 AI が、ヘルスケアからソフトウェア開発まで、どのような分野にどのような影響を及ぼしているのか、また、生産性の向上、効率性の向上、そして私たちの生活をより快適にする可能性を秘めた AI の活用方法についてご紹介します。
+- 🎬 （英語、日本語字幕あり）Generative AI in Use
+
+    生成 AI が、ヘルスケアからソフトウェア開発まで、どの分野にどのような影響を与えているかを紹介します。生産性や効率を高め、私たちの生活をより快適にする可能性のある AI の活用方法も取り上げます。
 
     {% include youtube-list.html id="5D8A0PDsV2A" list="PLp4xNHWZ7IQkiouQzlnAPb_4YnBV6QFgt&index=4" %}
+
 <details class="transcript2">
 <summary> ▶日本語字幕 </summary>
 <div class="content">
@@ -254,7 +259,7 @@ GPT3.5 は昨年 11 月下旬に登場し大流行しました。
 <br>
 コードの膨大なデータセットを分析することでエラーを修正したり、コメントや説明を記述したり、あるいは新しいコード・スニペットを生成したりすることができます。
 <br>
-以前に書かれたコードの場合、生成 AI は、ユーザーが遭遇したときにドキュメントを書いたりコードを説明したりすることができ、他の開発者がコードを理解し実装するのを用容易にします。
+以前に書かれたコードの場合、生成 AI は、ユーザーが遭遇したときにドキュメントを書いたりコードを説明したりすることができ、他の開発者がコードを理解し実装するのを容易にします。
 <br>
 生成 AI は、ビデオナレーションの草稿を生成したり、複雑な概念を説明するのに役立つビジュアルを提案したりすることで、魅力的なマルチメディアコンテンツの作成を支援するために使用することもできます。
 <br>
@@ -265,58 +270,62 @@ GPT3.5 は昨年 11 月下旬に登場し大流行しました。
 臨床医の仕事量を軽減することから、開発者が新しいソフトウェアを書くのを助けることまで、生成 AI は人間の能力を補強するだけでなく、増幅させる可能性を秘めています。
 </div>
 </details>
-<br>
 
 ---
+
 ## 2. 生成 AI との対話 {#sec-2}
 
 生成 AI との対話を改善するためのプロンプト・エンジニアリングのテクニックを学び、演習でこれらのテクニックのいくつかを試してみましょう。
 
-- <a href="https://learning.intersystems.com/course/view.php?id=2453" target="_blank">体験環境付き演習：Optimizing Your Prompts for Generative AI</a>
-
-    AI プロンプトエンジニアリングのエッセンスを学び、効果的にリクエストを作成する方法を確認します。
-    
-    プロンプトエンジニアリングのテクニックを AI アプリケーションにどのように適合させるかを確認し、実際に試してみましょう。
-    
-    プロンプトのテクニックを活用することで、生成 AI ツールの出力を最適化し、目標達成に役立てることができます。
-    多くのテクニックが利用可能ですが、この演習では最も一般的な「Zero-shot学習」を試してみます。
-    
-    - Zero-shot学習：AI ツールに基本的なプロンプトをトレーニングや例なしで提供する。
-     
-    - タスク指向型プロンプト：特定のタスクを完了するためのプロンプトをデザインする。
-    
-    - Few-shot学習： AI ツールで事例を共有し、アウトプットを導く。
-    
-    - Chain of thought： 中間的な推論のステップを生成するために質問をする。
-    
-    - Instructional プロンプト： タスクの実行を直接指示する。
-    
-    - Chain プロンプト： 連続したプロンプトを使うことで、互いに高め合う。
-    
-    最初にビデオをご覧いただき、その後、演習環境を利用して演習を進めてみてください。
+> <span class="lang-tag lang-en">英語</span>
+>
+>- 🛠️ （英語）<a href="https://learning.intersystems.com/course/view.php?id=2453" target="_blank">Optimizing Your Prompts for Generative AI</a>
+>
+>    AI プロンプトエンジニアリングのエッセンスを学び、効果的にリクエストを作成する方法を確認します。
+>
+>    プロンプトエンジニアリングのテクニックを AI アプリケーションにどのように適合させるかを確認し、実際に試してみましょう。
+>
+>    プロンプトのテクニックを活用することで、生成 AI ツールの出力を最適化し、目標達成に役立てることができます。多くのテクニックが利用可能ですが、この演習では最も一般的な「Zero-shot学習」を試してみます。
+>
+>    - Zero-shot学習：AI ツールに基本的なプロンプトをトレーニングや例なしで提供する。
+>
+>    - タスク指向型プロンプト：特定のタスクを完了するためのプロンプトをデザインする。
+>
+>    - Few-shot学習： AI ツールで事例を共有し、アウトプットを導く。
+>
+>    - Chain of thought： 中間的な推論のステップを生成するために質問をする。
+>
+>    - Instructional プロンプト： タスクの実行を直接指示する。
+>
+>    - Chain プロンプト： 連続したプロンプトを使うことで、互いに高め合う。
+>
+>    最初にビデオをご覧いただき、その後、演習環境を利用して演習を進めてみてください。
+{: .block-tip}
 
 ---
+
 ## 3. AI の責任ある利用について学ぶ {#sec-3}
 
-生成 AI の安全で責任ある使用を保証するために InterSystems が行っている内容をご説明します。また、データの偏りを避けるためのベストプラクティスについて学習します。
+InterSystems が生成 AI の安全かつ責任ある利用を確保するためにどのような取り組みを行っているかを確認し、データにおけるバイアスを回避するためのベストプラクティスを学びましょう。
 
-- ビデオ：Using Generative AI Responsibly
+- 🎬 （英語）Using Generative AI Responsibly
 
-    このビデオを通して、生成 AI を使用する際の InterSystems の原則（透明性、データ・プライバシー、人間の能力を高めることに重点を置くなど）について、生成 AI をめぐる倫理的問題と、それを責任を持って使用する方法についての洞察を得ることができます。
+    InterSystems が提唱する生成 AI の利用に関する原則（透明性、データプライバシー、人間の能力向上への注力など）について学びましょう。生成型AIを取り巻く倫理的問題と、責任ある利用方法について理解を深めることができます。
 
     このビデオでは、オンライン学習コンテンツ担当マネージャーのジェニー・エイムズと、InterSystems のシニア・リーガル・カウンセルのマット・サンプルによるディスカッションをご覧いただけます。
 
     {% include youtube-list.html id="X0_7XHNdd8k" list="PLp4xNHWZ7IQkiouQzlnAPb_4YnBV6QFgt&index=6" %}
+
 <br>
 
-- ビデオ：Avoiding Bias in Machine Learning
+- 🎬 （英語）Avoiding Bias in Machine Learning
 
     このビデオでは、データやモデル自体の偏り、あるいはモデルの使用方法によって、機械学習にどのような偏りが生じるかを学習できます。
 
     バイアスを回避するためにどのような手段を講じることができるかをご覧ください。
 
     {% include youtube-list.html id="iR-xjr_6fGo" list="PLp4xNHWZ7IQkiouQzlnAPb_4YnBV6QFgt&index=7" %}
-<br>
+
 ---
 
 ## 4. 生成 AI をシステムに統合する {#sec-4}
@@ -325,23 +334,26 @@ GPT3.5 は昨年 11 月下旬に登場し大流行しました。
 
 セマンティック検索を促進するInterSystems IRIS® data platform のベクトル検索機能についてもご紹介します。
 
-- ビデオ：Preparing Your Data for Use with Generative AI
+- 🎬 （英語）Preparing Your Data for Use with Generative AI
 
     生成 AI アプリケーションのためにデータを準備する際に考慮すべきいくつかの重要な要素を学び、データの管理、安全性、公平性、充実性、正確性を確保する方法をご覧ください。
 
     {% include youtube-list.html id="rIsyOv4he2g" list="PLp4xNHWZ7IQkiouQzlnAPb_4YnBV6QFgt&index=8" %}
+
 <br>
 
-- ビデオ：What Is RAG?
+- 🎬 （英語）What Is RAG?
 
     Retrieval Augmented Generation（RAG）を使用すると、独自のデータを使用して、生成 AI からより正確な結果を得ることができます。
 
     {% include youtube-list.html id="u47GtXwePms" list="PLp4xNHWZ7IQkiouQzlnAPb_4YnBV6QFgt&index=10" %}
+
 <br>
 
-- ビデオ：Using Vector Search for Generative AI
+- 🎬 （英語、日本語字幕あり）Using Vector Search for Generative AI
 
-    RAG (Retrieval-Augmented Generation) の紹介と、InterSystems® が RAG ワークフローにどのように適合するかをご覧ください。 InterSystemsのIRIS®データ・プラットフォームのベクトル検索機能は、RAG セットアップで使用するための効率的なセマンティック検索を可能にします。
+    RAG (Retrieval-Augmented Generation) の紹介と、InterSystems® が RAG ワークフローにどのように適合するかをご覧ください。InterSystems IRIS® data platform のベクトル検索機能は、RAG のセットアップで使える効率的なセマンティック検索を可能にします。
+
     {% include youtube-list.html id="-4SAkjqCpCI" list="PLp4xNHWZ7IQkiouQzlnAPb_4YnBV6QFgt&index=9" %}
 
 <details class="transcript2">
@@ -376,17 +388,31 @@ InterSystems IRIS を使用してデータをベクター形式で保存する�
 InterSystems IRIS のベクター検索と、ベクター・ストレージを既存のアプリケーションにシームレスに実装する方法の詳細については、www.intersystems.com/VectorSearch をご覧ください。
 </div>
 </details>
-<br>
-- ビデオ：ベクトル検索のご紹介
+
+<div class="ja-content" markdown="1">
+
+<span class="lang-tag lang-ja">日本語</span>
+
+- 🎬 ベクトル検索のご紹介
 
     {% include youtube-list.html id="v0G7K2et_Yk" list="PLzSN_5VbNaxB39_H2QMMEG_EsNEFc0ASz&index=6" %}
-<br>
+
+</div>
 
 ---
+
 ## 5. 学習内容の確認 {#sec-5}
 
-このパスの小テストを受け、デジタルバッジを獲得しましょう。
+このラーニングパスの小テストを受け、デジタルバッジを獲得しましょう。
 
-このアセスメントにアクセスするためには、オンラインラーニング（USページ）のパス：<a href="https://learning.intersystems.com/course/view.php?id=2460" target="_blank">Getting Started with Generative AI</a> にあるチェックボックスを全て✅する必要があります。
+このアセスメントにアクセスするためには、英語のラーニングパスにあるチェックボックスをすべてチェックする必要があります。
 
+> <span class="lang-tag lang-en">英語</span>
+>
+>- 🧭 （英語）<a href="https://learning.intersystems.com/course/view.php?id=2460" target="_blank">Getting Started with Generative AI</a>
+{: .block-tip}
 
+---
+## 6. 次のステップ {#sec-6}
+- 🧭 [生成 AI アプリケーションの開発](DevelopingGenAIApp.html) についてさらに詳しく学びましょう。
+- 🎬 ドン・ウッドロックの<a href="https://learning.intersystems.com/mod/url/view.php?id=17189" target="_blank">「Code to Care」シリーズ</a> の他の動画はYouTubeでご覧ください。 

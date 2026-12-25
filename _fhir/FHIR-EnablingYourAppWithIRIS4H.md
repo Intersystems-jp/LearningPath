@@ -7,47 +7,54 @@ layout: post
 <!-- 
 > オリジナル[FHIR-Enabling Your Applications with InterSystems IRIS for Health](https://learning.intersystems.com/course/view.php?id=2323) -->
 
-InterSystems IRIS for Health™ を使用して、FHIR ファサード を作成することで、ヘルスケア・アプリケーションが HL7® FHIR® フォーマットでデータを送受信できるようなります。
+InterSystems IRIS for Health™ を使用して、FHIR ファサードを作成することで、ヘルスケア・アプリケーションが HL7® FHIR® フォーマットでデータを送受信できるようになります。
 
 このラーニングパスでは、以下の方法を学習します。
 
-- RESTを使用して、EHR のような外部の FHIR サーバーと対話するようにアプリケーションをセットアップする。
+- RESTを使用して、EHR のような外部の FHIR サーバーと対話するようにアプリケーションを設定する。
 - 標準的なヘルスケアデータ形式のメッセージを FHIR 形式に変換する。
-- FHIR 相互運用性アダプタ を使用してFHIR ファサードを設定する。
+- FHIR 相互運用性アダプタを使用して FHIR ファサードを設定する。
 
+このラーニングパスは、日本語のドキュメント・記事・ビデオを中心に構成しています。日本語がない一部のビデオやコースは、英語のものを併記しています。
+
+<a href="https://learning.intersystems.com/course/view.php?id=2323" target="_blank">🧭 FHIR-Enabling Your Applications with InterSystems（英語のラーニングパス）</a>
+
+---
 
 [1. 開始前の準備](#sec-1)
-
 [2. はじめに](#sec-2)
-
-[3. FHIRデータを送信するためのRESTの使用方法](#sec-3)
-
-[4. HL7 FHIRへのデータ変換](#sec-4)
-
-[5. FHIRファサードの作成](#sec-5)
+[3. FHIR データを送信するための REST の使用方法](#sec-3)
+[4. HL7 FHIR へのデータ変換](#sec-4)
+[5. FHIR ファサードの作成](#sec-5)
+[6. 次のステップ](#sec-6)
 
 ---
 ## 1. 開始前の準備 {#sec-1}
 
 FHIR の基本的な知識について確認するため、以下のビデオをご参照ください。
 
-このビデオは、国際モダンホスピタルショウ2022 インタ―システムズブースのミニシアターで開催された　一般社団法人 日本IHE協会　理事　接続検証委員長　塩川 康成 様　によるご講演ビデオです。
+このビデオは、国際モダンホスピタルショウ2022 インターシステムズブースのミニシアターで開催された 一般社団法人 日本IHE協会 理事 接続検証委員長 塩川 康成 様 によるご講演ビデオです。
 
->国際モダンホスピタルショウ　インタ―システムズブースのミニシアターでのご講演内容全般については、<a href="https://www.youtube.com/@InterSystemsJapan/playlists" target="_blank">InterSystems Japan YouTubeチャンネル</a> にて公開しております。
+> 国際モダンホスピタルショウ インターシステムズブースのミニシアターでのご講演内容全般については、<a href="https://www.youtube.com/@InterSystemsJapan/playlists" target="_blank">InterSystems Japan YouTubeチャンネル</a> にて公開しております。
 
 {% include youtube-list.html id="_Qgv9WqrN6k" list="PLgFt3CvX3OePAiRdrL8GmMzKNiCG_BJqP" %}
-<br>
 
-> **英語ビデオもあります**
->- <a href="https://learning.intersystems.com/course/view.php?name=What%20is%20FHIR" target="_blank">ビデオ（英語）:What Is FHIR?</a>
+> <span class="lang-tag lang-en">英語</span>
+>
+>- 🎬 （英語）<a href="https://learning.intersystems.com/course/view.php?name=What%20is%20FHIR" target="_blank">What Is FHIR?</a>
 {: .block-tip}
 
 ---
+
 ## 2. はじめに {#sec-2}
 
 アプリケーションの FHIR 化に必要なアーキテクチャをご紹介します。
 
-- <a href="https://learning.intersystems.com/course/view.php?id=2137" target="_blank">ビデオ（英語）：FHIR Facade Architecture Overview</a>
+- 🎬 （英語、日本語字幕あり）<a href="https://learning.intersystems.com/course/view.php?id=2137" target="_blank">FHIR Facade Architecture Overview</a>
+
+    アプリケーションが HL7® FHIR® リクエストに応答できるように、FHIR ファサードアーキテクチャの設定方法を確認できます。
+
+    このアーキテクチャを使用することで、InterSystems サーバーを FHIR サーバーとして機能させ、FHIR リポジトリを持たない環境でも FHIR リクエストをサポートできるようになります。
 
     <details class="transcript2">
     <summary> ▶日本語字幕 </summary>
@@ -62,13 +69,13 @@ FHIR の基本的な知識について確認するため、以下のビデオを
 <br>
     FHIR データで動作するようにアプリケーションを準備することは、いくつかの理由から非常に重要です。連邦規制がそれを義務付けるかもしれないし、市場のニーズがそれを要求するかもしれないし、他のシステムとの統合がそれを必要とするかもしれない。
 <br>
-    FHIR Facade アーキテクチャを使用するアプリケーションでは、患者データは 2 つの場所からアクセスできます。まず、InterSytsems のデータベースから直接データにアクセスできます。または、別のデータベースまたはサービス、たとえば MySQL データベースや REST API からデータにアクセスすることもできます。アーキテクチャはそれぞれ若干異なりますが、どちらのセットアップも可能です。
+    FHIR Facade アーキテクチャを使用するアプリケーションでは、患者データは 2 つの場所からアクセスできます。まず、InterSystems のデータベースから直接データにアクセスできます。または、別のデータベースまたはサービス、たとえば MySQL データベースや REST API からデータにアクセスすることもできます。アーキテクチャはそれぞれ若干異なりますが、どちらのセットアップも可能です。
 <br>
     MySQL データベースに患者データを格納している医療アプリケーションを考えてみよう。このアプリケーションは何年も前のものなので、FHIR データソースで動作するように書き直すには多くの時間と労力が必要になる。
 <br>
     また、この医療ネットワーク内のアプリケーションのコンシューマー（新しい放射線科施設など）は、このアプリケーションに患者データのリクエストを行う準備ができており、その見返りとして FHIR リソースを期待しています。
 <br>
-    アプリケーションを書き直す代わりに、IntrSystems の技術を使って、FHIR リソースをネットワーク内の他者と共有できるようにするためのブリッジとして機能する FHIR サーバを作成することができます。
+    アプリケーションを書き直す代わりに、InterSystems の技術を使って、FHIR リソースをネットワーク内の他者と共有できるようにするためのブリッジとして機能する FHIR サーバーを作成することができます。
 <br>
     コードによってカスタム FHIR インタラクションを構築する方法と、InterSystems IRIS for Health または HealthShare 内の FHIR 相互運用性コンポーネントを使用してカスタム・データ・パイプラインを構築する方法です。
 <br>
@@ -95,43 +102,39 @@ FHIR の基本的な知識について確認するため、以下のビデオを
     まとめると、このアーキテクチャは、既存のアプリケーションが FHIR データとシームレスに連携することを可能にし、ネットワーク内のすべてのアプリケーションに価値を提供することができます。
     </div>
     </details>
-    <br>
-
-    アプリケーションが HL7® FHIR® リクエストに応答できるように、FHIR ファサードアーキテクチャをセットアップする方法を確認できます。
-    
-    このアーキテクチャを使用することで、InterSystems サーバーを FHIR サーバーのように扱うことができ、FHIR リポジトリを持たない環境でも FHIR リクエストをサポートできるようになります。
 
 ---
-## 3. FHIRデータを送信するためのRESTの使用方法 {#sec-3}
 
-InterSystems の data platform で REST エンドポイントを設定し、REST を使用した FHIR 相互運用性アダプタを使用して外部の FHIR サーバーとやり取りする方法を確認します。
+## 3. FHIR データを送信するための REST の使用方法 {#sec-3}
+
+InterSystems の data platform で REST エンドポイントを設定し、FHIR 相互運用性アダプタ（REST 版）を使って外部の FHIR サーバーとやり取りする方法を確認します。
 
 また、返送された FHIR リソースを FHIR レスポンス・メッセージに設定し REST 経由で FHIR データを返送する方法を演習します。
 
+- 🎓 <a href="https://learning.intersystems.com/course/view.php?name=REST%20Services-JA" target="_blank">RESTful サービスのセットアップ</a>
 
-- <a href="https://docs.intersystems.com/irisforhealthlatestj/csp/docbook/DocBook.UI.Page.cls?KEY=HXFHIR_fhir_adapter" target="_blank">ドキュメント：FHIR相互運用アダプタ</a>
+- 📖 <a href="https://docs.intersystems.com/irisforhealthlatestj/csp/docbook/DocBook.UI.Page.cls?KEY=HXFHIRPROD_fhir_adapter" target="_blank">相互運用プロダクション向け FHIR アダプタ</a>
 
-- <a href="https://jp.community.intersystems.com/node/479596" target="_blank">記事：【はじめてのInterSystems IRIS】セルフラーニングビデオ：アクセス編：（REST）APIファーストで作成するRESTディスパッチクラス</a>
+- ご参考📝 <a href="https://jp.community.intersystems.com/node/479596" target="_blank">【はじめてのInterSystems IRIS】セルフラーニングビデオ：アクセス編：（REST）APIファーストで作成するRESTディスパッチクラス</a>
 
-    {% include youtube-list.html id="SwquEq1fjTk" list="PLzSN_5VbNaxBPaSSINLzv-CkDJy00bOSQ" %} 
-<br>
-- <a href="https://jp.community.intersystems.com/node/559356" target="_blank">記事：REST経由で情報を入力する場合の Interoperability（相互運用性機能）のサンプル</a>　
-<br>
+    {% include youtube-list.html id="SwquEq1fjTk" list="PLzSN_5VbNaxBPaSSINLzv-CkDJy00bOSQ" %}
 
-> **英語ですが、オンラインコースもあります**
->- <a href="https://learning.intersystems.com/course/view.php?name=FHIRTransformations" target="_blank">オンラインコース（英語）：Transforming Data into the HL7 FHIR Format</a>
+- 📝 <a href="https://jp.community.intersystems.com/node/559356" target="_blank">REST経由で情報を入力する場合の Interoperability（相互運用性機能）のサンプル</a>
+
+> <span class="lang-tag lang-en">英語</span>
+>
+>- 🎓 （英語）<a href="https://learning.intersystems.com/course/view.php?name=FHIRTransformations" target="_blank">Transforming Data into the HL7 FHIR Format</a>
+>
+>- 🎬 （英語）<a href="https://learning.intersystems.com/course/view.php?name=FHIRStarterDemo" target="_blank">Converting Legacy Data to HL7 FHIR R4 in InterSystems IRIS for Health</a>
+>
+>    このビデオでは、InterSystems IRIS® for Health の Summary Document Architecture（SDA）を介して、様々なレガシーデータフォーマットを HL7® FHIR® 標準に変換する方法をご紹介します。
+>
+>    ビデオでは、InterSystems IRIS for Health のビジネスロジックと相互運用性機能を使用して、入力される HL7® CDA®、CSV、HL7® V2、XML 形式のデータを FHIR に変換します。
+>
+>    このビデオで紹介するデモアプリケーションをダウンロードできます。
+>
+>    <a href="https://github.com/intersystems/Samples-SUREFHIR" target="_blank">FHIRStarter Demo GitHub</a> リポジトリにアクセスし、コンテナの実行手順に従ってください。また、デモを実行するにはDockerのインストールが必要です。
 {: .block-tip}
-
-- <a href="https://learning.intersystems.com/course/view.php?name=FHIRStarterDemo" target="_blank">ビデオ（英語）:Converting Legacy Data to HL7 FHIR R4 in InterSystems IRIS for Health</a>
-
-
-    このビデオでは、InterSystems IRIS® for Health の Summary Document Architecture（SDA）を介して、様々なレガシーデータフォーマットを HL7® FHIR® 標準に変換する方法をご紹介します。
-    
-    ビデオでは、InterSystems IRIS for Health のビジネスロジックと相互運用性機能を使用して、入力されるHL7® CDA®、CSV、HL7® V2、XML データタイプを FHIR に変換します。
-    
-    このビデオで紹介するデモアプリケーションをダウンロードできます。
-    
-    <a href="https://github.com/intersystems/Samples-SUREFHIR" target="_blank">FHIRStarter Demo GitHub</a> リポジトリにアクセスし、コンテナの実行手順に従ってください。また、デモを実行するにはDockerのインストールが必要です。
 
 > **FHIRファサードを体験できる講師付きトレーニングコースをご提供しています**
 >
@@ -140,25 +143,28 @@ InterSystems の data platform で REST エンドポイントを設定し、REST
 {: .block-warning}
 
 ---
+
 ## 4. HL7 FHIRへのデータ変換 {#sec-4}
 
 インターシステムズの標準データフォーマットである SDA について学び、SDA を使用して標準的なヘルスケアフォーマットのデータを FHIR フォーマットに変換する方法を学習します。
 
-- <a href="https://docs.intersystems.com/irisforhealthlatestj/csp/docbook/DocBook.UI.Page.cls?KEY=HXSDA_ch_sda" target="_blank">ドキュメント：SDAドキュメント</a>
+- 📖 <a href="https://docs.intersystems.com/irisforhealthlatestj/csp/docbook/DocBook.UI.Page.cls?KEY=HXSDA_ch_sda" target="_blank">SDAドキュメント</a>
 
-- <a href="https://learning.intersystems.com/course/view.php?name=FHIRFacadeInteropAdapter" target="_blank">体験環境付き演習（英語）:Creating a Simple FHIR Facade</a>
-
-    InterSystems IRIS® for Health のインスタンスを使用して、FHIR Facade アーキテクチャを作成および構成し、システムが HL7® FHIR® リクエストを受け入れ、データがこの形式で元々保存されていない場合でも FHIR データを返せるようにします。
-    
-    FHIR Facade を作成するには、FHIR 相互運用性アダプタを使用します。これは、特別なビジネスホストを使用してプロダクションで FHIR リクエストを処理する新しい相互運用性 REST エンドポイントを作成します。
-    
-    このプロダクションを使用して、データの検索と変換を促進し、要求されたデータを返すことができます。
-    この演習では、内部形式でEMRデータを保存する医療施設の FHIR Facade を作成します。
-    
-    この施設では、患者の詳細を JSON 形式で返す REST API が設定されていますが、FHIR 形式の患者データのリクエストを受けています。
-
+> <span class="lang-tag lang-en">英語</span>
+>
+>- 🛠️ （英語）<a href="https://learning.intersystems.com/course/view.php?name=FHIRFacadeInteropAdapter" target="_blank">Creating a Simple FHIR Facade</a>
+>
+>    InterSystems IRIS® for Health のインスタンスを使用して、FHIR Facade アーキテクチャを作成および構成し、システムが HL7® FHIR® リクエストを受け入れ、データがこの形式で元々保存されていない場合でも FHIR データを返せるようにします。
+>
+>    FHIR Facade を作成するには、FHIR 相互運用性アダプタを使用します。これは、特別なビジネスホストを使用してプロダクションで FHIR リクエストを処理する新しい相互運用性 REST エンドポイントを作成します。
+>
+>    このプロダクションを使用して、データの検索と変換を促進し、要求されたデータを返すことができます。この演習では、内部形式でEMRデータを保存する医療施設の FHIR Facade を作成します。
+>
+>    この施設では、患者の詳細を JSON 形式で返す REST API が設定されていますが、FHIR 形式の患者データのリクエストを受けています。
+{: .block-tip}
 
 ---
+
 ## 5. FHIRファサードの作成 {#sec-5}
 
 ### FHIR JSONフォーマットを簡単に生成できる JSON Templateエンジンについて
@@ -173,7 +179,6 @@ InterSystems の data platform で REST エンドポイントを設定し、REST
 JSON テンプレートエンジンを利用して FHIR リソースの JSON を生成される方法については、以下ビデオで説明しています。
 
 {% include youtube-list.html id="H4LzOV-Tfzg" list="PLzSN_5VbNaxB39_H2QMMEG_EsNEFc0ASz" %}
-<br>
 
 ### JSONテンプレートエンジンを利用したFHIRファサードの例
 
@@ -192,20 +197,7 @@ JSON テンプレートエンジンを利用して、どのように CSV から 
 以下ビデオでは、バージョン 2024.1から追加された FHIR オブジェクトモデルを利用して FHIR リソースを作成する例をご紹介しています。
 
 {% include youtube-list.html id="onO1oJwFpeQ" list="PLzSN_5VbNaxBu4kMgZrK5iGi-GIGNxvpu" %}
-<br>
 
-> **体験環境つき演習（英語）もあります**
->
->- <a href="https://learning.intersystems.com/course/view.php?id=2274" target="_blank">体験環境付き演習（英語）：Creating a Simple FHIR Facade</a>
->
->    InterSystems IRIS for Health™ のインスタンスを使用して、FHIR ファサードアーキテクチャを作成および構成することで、システムが HL7® FHIR® リクエストを受け入れ、データが元々この形式で保存されていない場合でも FHIR データとして返すことができます。
->
->    FHIR ファサードを作成するには、FHIR 相互運用性アダプタを使用します。
->    
->    演習の中では、特別なビジネスホストを使用してプロダクションで FHIR リクエストを処理する新しい相互運用性 REST エンドポイントを作成します。
->    
->    このプロダクションは、データの検索と変換を簡単にし、要求された FHIR 形式のデータを返送するために利用できます。
->
->    演習は、内部形式で EMR データを保存する医療施設の FHIR ファサードを作成します。
->    この施設では、患者の詳細を JSON 形式で返す REST API が設定されていて、FHIR 形式の患者データのリクエストを受けている状況です。
-{: .block-tip}
+## 6. 次のステップ {#sec-6}
+
+InterSystems IRIS for Health に組み込まれている FHIR リポジトリを使用する [FHIR アプリケーション構築の基礎](BuildingBasicFHIRIntegration.html) を学習します。
